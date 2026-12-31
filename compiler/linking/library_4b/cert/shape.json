@@ -1,0 +1,11 @@
+{
+ "comment": "Shape of Qwen3-4B for the compiler version compiler_4b (kit.Model): query heads, key-value groups, head width, MLP width and the model's names. d and the table constants come from table_params/P.lean and MANIFEST.txt.",
+ "H": 32,
+ "G": 8,
+ "head_dim": 128,
+ "F": 9728,
+ "name": "Qwen3_4B",
+ "model_id": "Qwen/Qwen3-4B",
+ "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "marker": 151669
+}

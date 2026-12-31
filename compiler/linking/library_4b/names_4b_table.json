@@ -1,0 +1,6630 @@
+{
+"rule": "two-capital single tokens with certified margin >= 0.15 (shared name columns, F = 64, X in [2^13, 2^14))",
+"names_sha256": "9a70cd13de56ee6b558c636a857d45b6a1f5f365924ee1d793256179d0dca918",
+"names": [
+{
+"token": 6029,
+"text": "AA",
+"certified": true,
+"margin": 0.5647972336275062,
+"gate_bound": -6812.422555863856,
+"closest": [
+27991,
+" invested"
+],
+"passes": true
+},
+{
+"token": 1867,
+"text": "AB",
+"certified": true,
+"margin": 0.5031036433506316,
+"gate_bound": -6032.441224873065,
+"closest": [
+111521,
+"\u5206\u671f"
+],
+"passes": true
+},
+{
+"token": 1706,
+"text": "AC",
+"certified": true,
+"margin": 0.5085115303721505,
+"gate_bound": -6151.5771065950385,
+"closest": [
+18066,
+"_destroy"
+],
+"passes": true
+},
+{
+"token": 1808,
+"text": "AD",
+"certified": true,
+"margin": 0.4908198042890626,
+"gate_bound": -5903.362474411725,
+"closest": [
+121484,
+"\u587e"
+],
+"passes": true
+},
+{
+"token": 13669,
+"text": "AE",
+"certified": true,
+"margin": 0.47439257204760743,
+"gate_bound": -5701.439698696136,
+"closest": [
+11378,
+" (!$"
+],
+"passes": true
+},
+{
+"token": 8276,
+"text": "AF",
+"certified": true,
+"margin": 0.49949861661068673,
+"gate_bound": -6022.07671701908,
+"closest": [
+79326,
+"\ufffd\u65ad"
+],
+"passes": true
+},
+{
+"token": 1890,
+"text": "AG",
+"certified": true,
+"margin": 0.49625543121445,
+"gate_bound": -5973.646622568368,
+"closest": [
+113296,
+"\u8a69"
+],
+"passes": true
+},
+{
+"token": 29923,
+"text": "AH",
+"certified": true,
+"margin": 0.4388413820764878,
+"gate_bound": -5264.016633987426,
+"closest": [
+2069,
+"OD"
+],
+"passes": true
+},
+{
+"token": 15469,
+"text": "AI",
+"certified": true,
+"margin": 0.46012445212766107,
+"gate_bound": -5531.732065618037,
+"closest": [
+327,
+"ex"
+],
+"passes": true
+},
+{
+"token": 30594,
+"text": "AJ",
+"certified": true,
+"margin": 0.5212456850184761,
+"gate_bound": -6274.1023926734915,
+"closest": [
+1925,
+"On"
+],
+"passes": true
+},
+{
+"token": 11907,
+"text": "AK",
+"certified": true,
+"margin": 0.5575013626872141,
+"gate_bound": -6738.6745965480795,
+"closest": [
+83551,
+" Gibbs"
+],
+"passes": true
+},
+{
+"token": 969,
+"text": "AL",
+"certified": true,
+"margin": 0.5246188183876136,
+"gate_bound": -6326.811575412749,
+"closest": [
+8753,
+" AL"
+],
+"passes": true
+},
+{
+"token": 1402,
+"text": "AM",
+"certified": true,
+"margin": 0.5629703142079688,
+"gate_bound": -6778.836485505103,
+"closest": [
+579,
+"ib"
+],
+"passes": true
+},
+{
+"token": 1093,
+"text": "AN",
+"certified": true,
+"margin": 0.5481820899424629,
+"gate_bound": -6595.213503479957,
+"closest": [
+67200,
+" Seasons"
+],
+"passes": true
+},
+{
+"token": 18746,
+"text": "AO",
+"certified": true,
+"margin": 0.5227755901040516,
+"gate_bound": -6305.701166987418,
+"closest": [
+78381,
+" kao"
+],
+"passes": true
+},
+{
+"token": 2537,
+"text": "AP",
+"certified": true,
+"margin": 0.4578668449611514,
+"gate_bound": -5480.697150707244,
+"closest": [
+6083,
+" shape"
+],
+"passes": true
+},
+{
+"token": 92073,
+"text": "AQ",
+"certified": true,
+"margin": 0.5015004010368522,
+"gate_bound": -6049.701346397399,
+"closest": [
+3968,
+" ~"
+],
+"passes": true
+},
+{
+"token": 934,
+"text": "AR",
+"certified": true,
+"margin": 0.5446861551988076,
+"gate_bound": -6561.665143728255,
+"closest": [
+579,
+"ib"
+],
+"passes": true
+},
+{
+"token": 1911,
+"text": "AS",
+"certified": true,
+"margin": 0.5149193535444112,
+"gate_bound": -6198.299177646636,
+"closest": [
+114470,
+"\u793e\u79d1"
+],
+"passes": true
+},
+{
+"token": 828,
+"text": "AT",
+"certified": true,
+"margin": 0.5662390564711157,
+"gate_bound": -6845.729439616202,
+"closest": [
+148222,
+"\u09ad"
+],
+"passes": true
+},
+{
+"token": 35028,
+"text": "AU",
+"certified": true,
+"margin": 0.4966046253095743,
+"gate_bound": -5957.5948241725555,
+"closest": [
+8264,
+"EB"
+],
+"passes": true
+},
+{
+"token": 8093,
+"text": "AV",
+"certified": true,
+"margin": 0.5490256213780972,
+"gate_bound": -6618.701348304748,
+"closest": [
+27217,
+"avo"
+],
+"passes": true
+},
+{
+"token": 14419,
+"text": "AW",
+"certified": true,
+"margin": 0.5394979859524933,
+"gate_bound": -6494.590667247771,
+"closest": [
+46,
+"O"
+],
+"passes": true
+},
+{
+"token": 2954,
+"text": "AX",
+"certified": true,
+"margin": 0.5413618811327305,
+"gate_bound": -6519.4502086639395,
+"closest": [
+135325,
+"\uace0\uc694"
+],
+"passes": true
+},
+{
+"token": 3022,
+"text": "AY",
+"certified": true,
+"margin": 0.5555126877299624,
+"gate_bound": -6695.327623844146,
+"closest": [
+16178,
+" kv"
+],
+"passes": true
+},
+{
+"token": 23563,
+"text": "AZ",
+"certified": true,
+"margin": 0.5276297019270895,
+"gate_bound": -6361.977241128682,
+"closest": [
+5080,
+" higher"
+],
+"passes": true
+},
+{
+"token": 7064,
+"text": "BA",
+"certified": true,
+"margin": 0.5452921360730215,
+"gate_bound": -6573.435867786407,
+"closest": [
+4677,
+"BO"
+],
+"passes": true
+},
+{
+"token": 10098,
+"text": "BB",
+"certified": true,
+"margin": 0.49803975903154457,
+"gate_bound": -5978.839015305041,
+"closest": [
+19581,
+"++;"
+],
+"passes": true
+},
+{
+"token": 4897,
+"text": "BC",
+"certified": true,
+"margin": 0.5137689119100557,
+"gate_bound": -6196.398973941802,
+"closest": [
+47874,
+"\u670d\u52a1"
+],
+"passes": true
+},
+{
+"token": 9548,
+"text": "BD",
+"certified": true,
+"margin": 0.583004528181335,
+"gate_bound": -7027.834016680717,
+"closest": [
+94299,
+"\u901f"
+],
+"passes": true
+},
+{
+"token": 11594,
+"text": "BE",
+"certified": true,
+"margin": 0.5537004092281046,
+"gate_bound": -6654.068674981593,
+"closest": [
+99458,
+"\u7eb3"
+],
+"passes": true
+},
+{
+"token": 19883,
+"text": "BF",
+"certified": true,
+"margin": 0.5010790596714073,
+"gate_bound": -6043.602873325347,
+"closest": [
+59343,
+"BV"
+],
+"passes": true
+},
+{
+"token": 37762,
+"text": "BG",
+"certified": true,
+"margin": 0.5054287869626337,
+"gate_bound": -6069.062356948852,
+"closest": [
+55552,
+"buster"
+],
+"passes": true
+},
+{
+"token": 97151,
+"text": "BH",
+"certified": true,
+"margin": 0.573606607752519,
+"gate_bound": -6929.817028645425,
+"closest": [
+9548,
+"BD"
+],
+"passes": true
+},
+{
+"token": 8598,
+"text": "BI",
+"certified": true,
+"margin": 0.5425824592274178,
+"gate_bound": -6521.890620291232,
+"closest": [
+69628,
+"bios"
+],
+"passes": true
+},
+{
+"token": 14978,
+"text": "BJ",
+"certified": true,
+"margin": 0.5742549718917128,
+"gate_bound": -6929.091131448745,
+"closest": [
+72658,
+"isAdmin"
+],
+"passes": true
+},
+{
+"token": 88307,
+"text": "BK",
+"certified": true,
+"margin": 0.5641955179834268,
+"gate_bound": -6803.036151766776,
+"closest": [
+5927,
+" returned"
+],
+"passes": true
+},
+{
+"token": 9389,
+"text": "BL",
+"certified": true,
+"margin": 0.48038062311661855,
+"gate_bound": -5770.503599882125,
+"closest": [
+65930,
+" convex"
+],
+"passes": true
+},
+{
+"token": 28942,
+"text": "BM",
+"certified": true,
+"margin": 0.46330073214716877,
+"gate_bound": -5547.086493253707,
+"closest": [
+1174,
+"mer"
+],
+"passes": true
+},
+{
+"token": 15594,
+"text": "BN",
+"certified": true,
+"margin": 0.5771168192932032,
+"gate_bound": -6961.591566607355,
+"closest": [
+19433,
+"Inf"
+],
+"passes": true
+},
+{
+"token": 4677,
+"text": "BO",
+"certified": true,
+"margin": 0.5313200801782543,
+"gate_bound": -6417.963010311126,
+"closest": [
+2238,
+" too"
+],
+"passes": true
+},
+{
+"token": 26095,
+"text": "BP",
+"certified": true,
+"margin": 0.5306588435437037,
+"gate_bound": -6394.04593348503,
+"closest": [
+102206,
+"\u6848\u4f8b"
+],
+"passes": true
+},
+{
+"token": 13095,
+"text": "BR",
+"certified": true,
+"margin": 0.520614601032774,
+"gate_bound": -6280.489162206649,
+"closest": [
+40119,
+" resting"
+],
+"passes": true
+},
+{
+"token": 7347,
+"text": "BS",
+"certified": true,
+"margin": 0.5059992355038238,
+"gate_bound": -6087.789483785628,
+"closest": [
+318,
+"im"
+],
+"passes": true
+},
+{
+"token": 17602,
+"text": "BT",
+"certified": true,
+"margin": 0.4704899563242722,
+"gate_bound": -5679.522181510924,
+"closest": [
+9160,
+"bert"
+],
+"passes": true
+},
+{
+"token": 14928,
+"text": "BU",
+"certified": true,
+"margin": 0.4524341336034585,
+"gate_bound": -5415.5906076431265,
+"closest": [
+53200,
+" Laur"
+],
+"passes": true
+},
+{
+"token": 59343,
+"text": "BV",
+"certified": true,
+"margin": 0.4963673107113009,
+"gate_bound": -5967.824896931647,
+"closest": [
+3982,
+"\u2019ve"
+],
+"passes": true
+},
+{
+"token": 77563,
+"text": "BW",
+"certified": true,
+"margin": 0.45216953546510313,
+"gate_bound": -5433.007031917571,
+"closest": [
+12979,
+"CB"
+],
+"passes": true
+},
+{
+"token": 53878,
+"text": "BX",
+"certified": true,
+"margin": 0.5516938912828946,
+"gate_bound": -6658.0762288570395,
+"closest": [
+118020,
+"\u7eff\u6c34"
+],
+"passes": true
+},
+{
+"token": 19912,
+"text": "BY",
+"certified": true,
+"margin": 0.4650669064386836,
+"gate_bound": -5579.213875770568,
+"closest": [
+9548,
+"BD"
+],
+"passes": true
+},
+{
+"token": 5049,
+"text": "CA",
+"certified": true,
+"margin": 0.480641545761233,
+"gate_bound": -5770.928711175918,
+"closest": [
+7064,
+"BA"
+],
+"passes": true
+},
+{
+"token": 12979,
+"text": "CB",
+"certified": true,
+"margin": 0.5518196106940929,
+"gate_bound": -6658.1396174132815,
+"closest": [
+94299,
+"\u901f"
+],
+"passes": true
+},
+{
+"token": 3706,
+"text": "CC",
+"certified": true,
+"margin": 0.5058573742518717,
+"gate_bound": -6098.598419666289,
+"closest": [
+19291,
+"_channels"
+],
+"passes": true
+},
+{
+"token": 6484,
+"text": "CD",
+"certified": true,
+"margin": 0.527082498746018,
+"gate_bound": -6333.174925565719,
+"closest": [
+62,
+"_"
+],
+"passes": true
+},
+{
+"token": 2104,
+"text": "CE",
+"certified": true,
+"margin": 0.5354371331682214,
+"gate_bound": -6469.154382586478,
+"closest": [
+98577,
+" ive"
+],
+"passes": true
+},
+{
+"token": 9650,
+"text": "CF",
+"certified": true,
+"margin": 0.48815547754873506,
+"gate_bound": -5894.008009910583,
+"closest": [
+72058,
+"_CF"
+],
+"passes": true
+},
+{
+"token": 8798,
+"text": "CG",
+"certified": true,
+"margin": 0.5101661817504874,
+"gate_bound": -6152.400780439376,
+"closest": [
+1445,
+"(n"
+],
+"passes": true
+},
+{
+"token": 2149,
+"text": "CH",
+"certified": true,
+"margin": 0.519755234834104,
+"gate_bound": -6252.921321600675,
+"closest": [
+146505,
+"\ud835\udc42"
+],
+"passes": true
+},
+{
+"token": 11237,
+"text": "CI",
+"certified": true,
+"margin": 0.5209098498252511,
+"gate_bound": -6283.749114036559,
+"closest": [
+88366,
+".xhtml"
+],
+"passes": true
+},
+{
+"token": 3021,
+"text": "CK",
+"certified": true,
+"margin": 0.5381157644974922,
+"gate_bound": -6489.915832966565,
+"closest": [
+39337,
+"ohl"
+],
+"passes": true
+},
+{
+"token": 3140,
+"text": "CL",
+"certified": true,
+"margin": 0.5025579512982391,
+"gate_bound": -6058.362740993499,
+"closest": [
+2916,
+"PL"
+],
+"passes": true
+},
+{
+"token": 9985,
+"text": "CM",
+"certified": true,
+"margin": 0.4201817034751395,
+"gate_bound": -5050.949586182832,
+"closest": [
+99833,
+"\u6c47"
+],
+"passes": true
+},
+{
+"token": 28668,
+"text": "CN",
+"certified": true,
+"margin": 0.531909079390816,
+"gate_bound": -6385.060455553233,
+"closest": [
+7778,
+"SA"
+],
+"passes": true
+},
+{
+"token": 8281,
+"text": "CO",
+"certified": true,
+"margin": 0.5102302021191039,
+"gate_bound": -6150.191300749778,
+"closest": [
+111347,
+"\u6da9"
+],
+"passes": true
+},
+{
+"token": 7123,
+"text": "CP",
+"certified": true,
+"margin": 0.5082168595839935,
+"gate_bound": -6106.550324946641,
+"closest": [
+4672,
+"cp"
+],
+"passes": true
+},
+{
+"token": 8973,
+"text": "CR",
+"certified": true,
+"margin": 0.47603330092920737,
+"gate_bound": -5716.841001093387,
+"closest": [
+381,
+"----"
+],
+"passes": true
+},
+{
+"token": 6412,
+"text": "CS",
+"certified": true,
+"margin": 0.54456377375186,
+"gate_bound": -6562.867894291877,
+"closest": [
+3825,
+"GL"
+],
+"passes": true
+},
+{
+"token": 1162,
+"text": "CT",
+"certified": true,
+"margin": 0.5083276953409009,
+"gate_bound": -6113.9940496981135,
+"closest": [
+49642,
+"Hom"
+],
+"passes": true
+},
+{
+"token": 16799,
+"text": "CU",
+"certified": true,
+"margin": 0.5801195986446797,
+"gate_bound": -6994.273342460393,
+"closest": [
+100842,
+"\u81ea\u4e3b"
+],
+"passes": true
+},
+{
+"token": 19589,
+"text": "CV",
+"certified": true,
+"margin": 0.5365110261501714,
+"gate_bound": -6465.418723933398,
+"closest": [
+120583,
+"\u6387"
+],
+"passes": true
+},
+{
+"token": 66282,
+"text": "CW",
+"certified": true,
+"margin": 0.49424376223633554,
+"gate_bound": -5955.183115839957,
+"closest": [
+99832,
+"\u8363"
+],
+"passes": true
+},
+{
+"token": 65240,
+"text": "CX",
+"certified": true,
+"margin": 0.5010857416701201,
+"gate_bound": -6022.702207565307,
+"closest": [
+22245,
+"\\\"\\"
+],
+"passes": true
+},
+{
+"token": 34525,
+"text": "CY",
+"certified": true,
+"margin": 0.3668889655418101,
+"gate_bound": -4385.250213772058,
+"closest": [
+22578,
+" PI"
+],
+"passes": true
+},
+{
+"token": 6352,
+"text": "DA",
+"certified": true,
+"margin": 0.5694566846133314,
+"gate_bound": -6870.800609111785,
+"closest": [
+40721,
+" poz"
+],
+"passes": true
+},
+{
+"token": 3506,
+"text": "DB",
+"certified": true,
+"margin": 0.535217223800274,
+"gate_bound": -6452.3619623184195,
+"closest": [
+525,
+" are"
+],
+"passes": true
+},
+{
+"token": 5626,
+"text": "DC",
+"certified": true,
+"margin": 0.5454785185680323,
+"gate_bound": -6580.022082090377,
+"closest": [
+99259,
+"\u70ed"
+],
+"passes": true
+},
+{
+"token": 4103,
+"text": "DD",
+"certified": true,
+"margin": 0.517462703608746,
+"gate_bound": -6225.018977880477,
+"closest": [
+91361,
+"DDD"
+],
+"passes": true
+},
+{
+"token": 1150,
+"text": "DE",
+"certified": true,
+"margin": 0.6216379192661279,
+"gate_bound": -7498.7202219963065,
+"closest": [
+116472,
+"\u5927\u7eb2"
+],
+"passes": true
+},
+{
+"token": 5262,
+"text": "DF",
+"certified": true,
+"margin": 0.5694596266372278,
+"gate_bound": -6876.033086597919,
+"closest": [
+16524,
+"DL"
+],
+"passes": true
+},
+{
+"token": 53725,
+"text": "DG",
+"certified": true,
+"margin": 0.49403241821650995,
+"gate_bound": -5953.631699323653,
+"closest": [
+35,
+"D"
+],
+"passes": true
+},
+{
+"token": 51326,
+"text": "DH",
+"certified": true,
+"margin": 0.47482780074089476,
+"gate_bound": -5706.387248128652,
+"closest": [
+53725,
+"DG"
+],
+"passes": true
+},
+{
+"token": 17625,
+"text": "DI",
+"certified": true,
+"margin": 0.5204561127003542,
+"gate_bound": -6276.976886693387,
+"closest": [
+10505,
+" defend"
+],
+"passes": true
+},
+{
+"token": 53272,
+"text": "DJ",
+"certified": true,
+"margin": 0.5419569319508387,
+"gate_bound": -6530.686099797486,
+"closest": [
+40969,
+"'I"
+],
+"passes": true
+},
+{
+"token": 18301,
+"text": "DK",
+"certified": true,
+"margin": 0.5093790148695941,
+"gate_bound": -6126.060036003589,
+"closest": [
+126702,
+"\ub9bd"
+],
+"passes": true
+},
+{
+"token": 16524,
+"text": "DL",
+"certified": true,
+"margin": 0.5664414806822601,
+"gate_bound": -6850.240418672561,
+"closest": [
+52133,
+"\ufffd"
+],
+"passes": true
+},
+{
+"token": 8395,
+"text": "DM",
+"certified": true,
+"margin": 0.4501756165239077,
+"gate_bound": -5410.848241806029,
+"closest": [
+62099,
+" \ufffd"
+],
+"passes": true
+},
+{
+"token": 31264,
+"text": "DN",
+"certified": true,
+"margin": 0.5723106059027044,
+"gate_bound": -6910.311600804328,
+"closest": [
+12961,
+" \u0627"
+],
+"passes": true
+},
+{
+"token": 5865,
+"text": "DO",
+"certified": true,
+"margin": 0.5530632830656393,
+"gate_bound": -6675.542543087154,
+"closest": [
+89215,
+" ACM"
+],
+"passes": true
+},
+{
+"token": 10298,
+"text": "DP",
+"certified": true,
+"margin": 0.499134096672284,
+"gate_bound": -6018.680421113967,
+"closest": [
+98462,
+".Dial"
+],
+"passes": true
+},
+{
+"token": 7687,
+"text": "DR",
+"certified": true,
+"margin": 0.5676044938031191,
+"gate_bound": -6853.393372654914,
+"closest": [
+3612,
+"dr"
+],
+"passes": true
+},
+{
+"token": 5936,
+"text": "DS",
+"certified": true,
+"margin": 0.5527104198823595,
+"gate_bound": -6650.267867431044,
+"closest": [
+7326,
+"NA"
+],
+"passes": true
+},
+{
+"token": 10599,
+"text": "DT",
+"certified": true,
+"margin": 0.5569315985105083,
+"gate_bound": -6732.6315127015105,
+"closest": [
+7684,
+" Good"
+],
+"passes": true
+},
+{
+"token": 21547,
+"text": "DU",
+"certified": true,
+"margin": 0.45796239797521227,
+"gate_bound": -5490.626170158385,
+"closest": [
+20637,
+"GM"
+],
+"passes": true
+},
+{
+"token": 61971,
+"text": "DV",
+"certified": true,
+"margin": 0.46611601675717856,
+"gate_bound": -5610.936927318572,
+"closest": [
+23759,
+" structural"
+],
+"passes": true
+},
+{
+"token": 54219,
+"text": "DW",
+"certified": true,
+"margin": 0.5376960513004151,
+"gate_bound": -6463.985558927058,
+"closest": [
+548,
+" pr"
+],
+"passes": true
+},
+{
+"token": 16591,
+"text": "DX",
+"certified": true,
+"margin": 0.5551594233099738,
+"gate_bound": -6696.019631326198,
+"closest": [
+26377,
+" Repository"
+],
+"passes": true
+},
+{
+"token": 69916,
+"text": "DY",
+"certified": true,
+"margin": 0.5310610676194951,
+"gate_bound": -6422.737843036651,
+"closest": [
+23408,
+"LAN"
+],
+"passes": true
+},
+{
+"token": 19112,
+"text": "EA",
+"certified": true,
+"margin": 0.5683035470521641,
+"gate_bound": -6843.202016830443,
+"closest": [
+60021,
+" hoch"
+],
+"passes": true
+},
+{
+"token": 8264,
+"text": "EB",
+"certified": true,
+"margin": 0.5455698878436013,
+"gate_bound": -6574.462464630603,
+"closest": [
+99748,
+"\u793c"
+],
+"passes": true
+},
+{
+"token": 7498,
+"text": "EC",
+"certified": true,
+"margin": 0.492263403607267,
+"gate_bound": -5917.363793849944,
+"closest": [
+15469,
+"AI"
+],
+"passes": true
+},
+{
+"token": 1479,
+"text": "ED",
+"certified": true,
+"margin": 0.5504982530920586,
+"gate_bound": -6634.010885715484,
+"closest": [
+56702,
+"ToLeft"
+],
+"passes": true
+},
+{
+"token": 7099,
+"text": "EE",
+"certified": true,
+"margin": 0.5061008570515633,
+"gate_bound": -6077.524027434177,
+"closest": [
+60155,
+"OX"
+],
+"passes": true
+},
+{
+"token": 14884,
+"text": "EF",
+"certified": true,
+"margin": 0.5440392006816188,
+"gate_bound": -6552.546365994959,
+"closest": [
+348,
+" v"
+],
+"passes": true
+},
+{
+"token": 9376,
+"text": "EG",
+"certified": true,
+"margin": 0.5586693932823817,
+"gate_bound": -6773.801684610545,
+"closest": [
+27910,
+"\u064e"
+],
+"passes": true
+},
+{
+"token": 45589,
+"text": "EH",
+"certified": true,
+"margin": 0.4502947757752619,
+"gate_bound": -5402.196786701678,
+"closest": [
+49255,
+"nyder"
+],
+"passes": true
+},
+{
+"token": 78782,
+"text": "EI",
+"certified": true,
+"margin": 0.5242050090004814,
+"gate_bound": -6304.585191071033,
+"closest": [
+116208,
+"\u5b9a\u5c45"
+],
+"passes": true
+},
+{
+"token": 71133,
+"text": "EK",
+"certified": true,
+"margin": 0.542429410569054,
+"gate_bound": -6525.066229820251,
+"closest": [
+15204,
+"TA"
+],
+"passes": true
+},
+{
+"token": 2749,
+"text": "EL",
+"certified": true,
+"margin": 0.5240695467142462,
+"gate_bound": -6309.342768371104,
+"closest": [
+2446,
+"TE"
+],
+"passes": true
+},
+{
+"token": 2716,
+"text": "EM",
+"certified": true,
+"margin": 0.5488921550283535,
+"gate_bound": -6623.476424127816,
+"closest": [
+141894,
+" \u0441\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0438"
+],
+"passes": true
+},
+{
+"token": 953,
+"text": "EN",
+"certified": true,
+"margin": 0.5765809791525253,
+"gate_bound": -6962.270355105399,
+"closest": [
+112090,
+"\u5174\u4e1a"
+],
+"passes": true
+},
+{
+"token": 6760,
+"text": "EO",
+"certified": true,
+"margin": 0.6004840000807891,
+"gate_bound": -7247.895093992352,
+"closest": [
+8264,
+"EB"
+],
+"passes": true
+},
+{
+"token": 9197,
+"text": "EP",
+"certified": true,
+"margin": 0.5772041170400426,
+"gate_bound": -6956.83782172203,
+"closest": [
+4155,
+" ep"
+],
+"passes": true
+},
+{
+"token": 54007,
+"text": "EQ",
+"certified": true,
+"margin": 0.5163753781163756,
+"gate_bound": -6214.122394025325,
+"closest": [
+131657,
+"\u0631\u0627\u062d"
+],
+"passes": true
+},
+{
+"token": 640,
+"text": "ER",
+"certified": true,
+"margin": 0.5379438928570948,
+"gate_bound": -6484.439952492713,
+"closest": [
+1799,
+"HE"
+],
+"passes": true
+},
+{
+"token": 1570,
+"text": "ES",
+"certified": true,
+"margin": 0.5826530251285402,
+"gate_bound": -7012.085080623626,
+"closest": [
+19287,
+" ES"
+],
+"passes": true
+},
+{
+"token": 1348,
+"text": "ET",
+"certified": true,
+"margin": 0.5563196232044393,
+"gate_bound": -6713.8273460268965,
+"closest": [
+81708,
+"yne"
+],
+"passes": true
+},
+{
+"token": 38807,
+"text": "EU",
+"certified": true,
+"margin": 0.5427683214527426,
+"gate_bound": -6538.925061464309,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 46010,
+"text": "EV",
+"certified": true,
+"margin": 0.5372005363245751,
+"gate_bound": -6469.158336400985,
+"closest": [
+1622,
+" dec"
+],
+"passes": true
+},
+{
+"token": 37779,
+"text": "EW",
+"certified": true,
+"margin": 0.544495777682997,
+"gate_bound": -6574.572868347167,
+"closest": [
+10414,
+" tips"
+],
+"passes": true
+},
+{
+"token": 3257,
+"text": "EX",
+"certified": true,
+"margin": 0.533301815059072,
+"gate_bound": -6416.146572589873,
+"closest": [
+7179,
+" International"
+],
+"passes": true
+},
+{
+"token": 97278,
+"text": "EZ",
+"certified": true,
+"margin": 0.45423202563459447,
+"gate_bound": -5463.1420035362235,
+"closest": [
+6841,
+" Back"
+],
+"passes": true
+},
+{
+"token": 3627,
+"text": "FA",
+"certified": true,
+"margin": 0.5396715469686648,
+"gate_bound": -6520.348704993724,
+"closest": [
+5827,
+" grid"
+],
+"passes": true
+},
+{
+"token": 16208,
+"text": "FB",
+"certified": true,
+"margin": 0.4199619190035387,
+"gate_bound": -5034.696860790252,
+"closest": [
+1748,
+"FF"
+],
+"passes": true
+},
+{
+"token": 6754,
+"text": "FC",
+"certified": true,
+"margin": 0.5741110178876387,
+"gate_bound": -6925.815021276473,
+"closest": [
+2753,
+"No"
+],
+"passes": true
+},
+{
+"token": 14596,
+"text": "FD",
+"certified": true,
+"margin": 0.38655747100869736,
+"gate_bound": -4630.619107484817,
+"closest": [
+35318,
+" FD"
+],
+"passes": true
+},
+{
+"token": 11419,
+"text": "FE",
+"certified": true,
+"margin": 0.5059341022319642,
+"gate_bound": -6106.372974753379,
+"closest": [
+13409,
+" Emp"
+],
+"passes": true
+},
+{
+"token": 1748,
+"text": "FF",
+"certified": true,
+"margin": 0.5472777522046478,
+"gate_bound": -6599.839329719543,
+"closest": [
+90761,
+"kke"
+],
+"passes": true
+},
+{
+"token": 12001,
+"text": "FG",
+"certified": true,
+"margin": 0.5423576137761341,
+"gate_bound": -6529.710887908935,
+"closest": [
+4817,
+"fg"
+],
+"passes": true
+},
+{
+"token": 83314,
+"text": "FH",
+"certified": true,
+"margin": 0.461148976213,
+"gate_bound": -5541.134939074515,
+"closest": [
+150431,
+"\u0c26"
+],
+"passes": true
+},
+{
+"token": 19426,
+"text": "FI",
+"certified": true,
+"margin": 0.46494932814819667,
+"gate_bound": -5579.0350580215445,
+"closest": [
+142510,
+" \ud53c"
+],
+"passes": true
+},
+{
+"token": 26998,
+"text": "FK",
+"certified": true,
+"margin": 0.4514210161137282,
+"gate_bound": -5411.189792037009,
+"closest": [
+37823,
+"numberOf"
+],
+"passes": true
+},
+{
+"token": 6126,
+"text": "FL",
+"certified": true,
+"margin": 0.5056380362981071,
+"gate_bound": -6082.720397472381,
+"closest": [
+144775,
+"\u02dc"
+],
+"passes": true
+},
+{
+"token": 25609,
+"text": "FM",
+"certified": true,
+"margin": 0.5199453646090318,
+"gate_bound": -6266.710549570619,
+"closest": [
+25122,
+" Mesh"
+],
+"passes": true
+},
+{
+"token": 41604,
+"text": "FN",
+"certified": true,
+"margin": 0.4385795361677169,
+"gate_bound": -5261.196812376379,
+"closest": [
+13635,
+".move"
+],
+"passes": true
+},
+{
+"token": 3788,
+"text": "FO",
+"certified": true,
+"margin": 0.5229255604483967,
+"gate_bound": -6296.320265769958,
+"closest": [
+506,
+" O"
+],
+"passes": true
+},
+{
+"token": 11698,
+"text": "FP",
+"certified": true,
+"margin": 0.49353182541250523,
+"gate_bound": -5938.400660753249,
+"closest": [
+2747,
+" site"
+],
+"passes": true
+},
+{
+"token": 10504,
+"text": "FR",
+"certified": true,
+"margin": 0.44049839396517554,
+"gate_bound": -5259.157702445983,
+"closest": [
+14606,
+" inspired"
+],
+"passes": true
+},
+{
+"token": 8485,
+"text": "FS",
+"certified": true,
+"margin": 0.5089829365905792,
+"gate_bound": -6123.201181471347,
+"closest": [
+42239,
+"ETF"
+],
+"passes": true
+},
+{
+"token": 3994,
+"text": "FT",
+"certified": true,
+"margin": 0.4600543048949759,
+"gate_bound": -5527.390063285827,
+"closest": [
+60867,
+"LayoutParams"
+],
+"passes": true
+},
+{
+"token": 81213,
+"text": "FU",
+"certified": true,
+"margin": 0.5741515646787625,
+"gate_bound": -6934.100130021571,
+"closest": [
+127846,
+"m\u00f6"
+],
+"passes": true
+},
+{
+"token": 18222,
+"text": "FW",
+"certified": true,
+"margin": 0.5146005988835078,
+"gate_bound": -6175.793011248111,
+"closest": [
+6528,
+"_line"
+],
+"passes": true
+},
+{
+"token": 16381,
+"text": "FX",
+"certified": true,
+"margin": 0.5693698456469638,
+"gate_bound": -6856.602239012717,
+"closest": [
+57,
+"Z"
+],
+"passes": true
+},
+{
+"token": 80929,
+"text": "FY",
+"certified": true,
+"margin": 0.5641022772262702,
+"gate_bound": -6823.749669790267,
+"closest": [
+63282,
+" moderation"
+],
+"passes": true
+},
+{
+"token": 16128,
+"text": "GA",
+"certified": true,
+"margin": 0.5406296931275533,
+"gate_bound": -6516.2037711143485,
+"closest": [
+4305,
+"RI"
+],
+"passes": true
+},
+{
+"token": 5381,
+"text": "GB",
+"certified": true,
+"margin": 0.49560682923914884,
+"gate_bound": -5966.786933422088,
+"closest": [
+51541,
+"ativas"
+],
+"passes": true
+},
+{
+"token": 22863,
+"text": "GC",
+"certified": true,
+"margin": 0.5437052357708346,
+"gate_bound": -6539.865085184573,
+"closest": [
+51790,
+"_gap"
+],
+"passes": true
+},
+{
+"token": 40849,
+"text": "GD",
+"certified": true,
+"margin": 0.49821615554254406,
+"gate_bound": -5994.827443540095,
+"closest": [
+4221,
+" among"
+],
+"passes": true
+},
+{
+"token": 10777,
+"text": "GE",
+"certified": true,
+"margin": 0.5583289260403155,
+"gate_bound": -6742.848107188939,
+"closest": [
+3385,
+" DE"
+],
+"passes": true
+},
+{
+"token": 36332,
+"text": "GF",
+"certified": true,
+"margin": 0.47111258896189523,
+"gate_bound": -5663.4753897190085,
+"closest": [
+5381,
+"GB"
+],
+"passes": true
+},
+{
+"token": 22254,
+"text": "GG",
+"certified": true,
+"margin": 0.5215976685792815,
+"gate_bound": -6278.8167630136,
+"closest": [
+137777,
+"\u65e5\u3005"
+],
+"passes": true
+},
+{
+"token": 44676,
+"text": "GH",
+"certified": true,
+"margin": 0.5237586036358118,
+"gate_bound": -6314.361764371394,
+"closest": [
+28668,
+"CN"
+],
+"passes": true
+},
+{
+"token": 28034,
+"text": "GI",
+"certified": true,
+"margin": 0.48026873675652937,
+"gate_bound": -5774.68287551403,
+"closest": [
+17366,
+"etr"
+],
+"passes": true
+},
+{
+"token": 3825,
+"text": "GL",
+"certified": true,
+"margin": 0.5378517821367595,
+"gate_bound": -6467.978945970534,
+"closest": [
+15581,
+" nd"
+],
+"passes": true
+},
+{
+"token": 20637,
+"text": "GM",
+"certified": true,
+"margin": 0.5453766848009431,
+"gate_bound": -6572.225261121987,
+"closest": [
+74108,
+" ......"
+],
+"passes": true
+},
+{
+"token": 25167,
+"text": "GN",
+"certified": true,
+"margin": 0.5109676092549783,
+"gate_bound": -6142.083533167838,
+"closest": [
+85123,
+".Glide"
+],
+"passes": true
+},
+{
+"token": 15513,
+"text": "GO",
+"certified": true,
+"margin": 0.5078680212673564,
+"gate_bound": -6121.506452202796,
+"closest": [
+22863,
+"GC"
+],
+"passes": true
+},
+{
+"token": 24430,
+"text": "GP",
+"certified": true,
+"margin": 0.4863582885813835,
+"gate_bound": -5853.659796476363,
+"closest": [
+97409,
+" GK"
+],
+"passes": true
+},
+{
+"token": 8626,
+"text": "GR",
+"certified": true,
+"margin": 0.5358161515833519,
+"gate_bound": -6454.200025616213,
+"closest": [
+20517,
+" Calculate"
+],
+"passes": true
+},
+{
+"token": 16522,
+"text": "GS",
+"certified": true,
+"margin": 0.5314744457020232,
+"gate_bound": -6390.401207923888,
+"closest": [
+9127,
+" Rock"
+],
+"passes": true
+},
+{
+"token": 25388,
+"text": "GT",
+"certified": true,
+"margin": 0.49367387333060764,
+"gate_bound": -5941.828263759612,
+"closest": [
+8360,
+"itect"
+],
+"passes": true
+},
+{
+"token": 54695,
+"text": "GU",
+"certified": true,
+"margin": 0.5650744241666537,
+"gate_bound": -6788.016511678695,
+"closest": [
+60261,
+" tariff"
+],
+"passes": true
+},
+{
+"token": 39718,
+"text": "GV",
+"certified": true,
+"margin": 0.5598492987395618,
+"gate_bound": -6774.102079510688,
+"closest": [
+51285,
+" COMM"
+],
+"passes": true
+},
+{
+"token": 62565,
+"text": "GW",
+"certified": true,
+"margin": 0.5537896751427405,
+"gate_bound": -6692.733227968215,
+"closest": [
+99432,
+"\u697c"
+],
+"passes": true
+},
+{
+"token": 84432,
+"text": "GX",
+"certified": true,
+"margin": 0.5465274940723158,
+"gate_bound": -6572.7857359945765,
+"closest": [
+96617,
+" s\u00fbr"
+],
+"passes": true
+},
+{
+"token": 41470,
+"text": "GY",
+"certified": true,
+"margin": 0.6096977277257846,
+"gate_bound": -7355.315591782331,
+"closest": [
+43614,
+" \ufffd"
+],
+"passes": true
+},
+{
+"token": 17020,
+"text": "HA",
+"certified": true,
+"margin": 0.5003629885388806,
+"gate_bound": -5999.445157647132,
+"closest": [
+61018,
+"isoft"
+],
+"passes": true
+},
+{
+"token": 30725,
+"text": "HB",
+"certified": true,
+"margin": 0.5101139447944731,
+"gate_bound": -6128.706943511962,
+"closest": [
+39701,
+" HB"
+],
+"passes": true
+},
+{
+"token": 22455,
+"text": "HC",
+"certified": true,
+"margin": 0.4766418790003023,
+"gate_bound": -5721.855571088147,
+"closest": [
+24906,
+" WS"
+],
+"passes": true
+},
+{
+"token": 19147,
+"text": "HD",
+"certified": true,
+"margin": 0.4774757749054639,
+"gate_bound": -5749.189628839492,
+"closest": [
+933,
+" ag"
+],
+"passes": true
+},
+{
+"token": 1799,
+"text": "HE",
+"certified": true,
+"margin": 0.5433794129503638,
+"gate_bound": -6544.8689970970145,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 49716,
+"text": "HF",
+"certified": true,
+"margin": 0.48863520665894006,
+"gate_bound": -5875.097291707992,
+"closest": [
+33575,
+"'label"
+],
+"passes": true
+},
+{
+"token": 90111,
+"text": "HG",
+"certified": true,
+"margin": 0.5401774084055915,
+"gate_bound": -6506.526452213525,
+"closest": [
+49502,
+"_LOOP"
+],
+"passes": true
+},
+{
+"token": 23180,
+"text": "HH",
+"certified": true,
+"margin": 0.5013364378037526,
+"gate_bound": -6056.172961473464,
+"closest": [
+134315,
+" H\u00f2a"
+],
+"passes": true
+},
+{
+"token": 23913,
+"text": "HI",
+"certified": true,
+"margin": 0.5020209916878676,
+"gate_bound": -6037.1629173588,
+"closest": [
+28422,
+" rng"
+],
+"passes": true
+},
+{
+"token": 57447,
+"text": "HK",
+"certified": true,
+"margin": 0.5357777544122597,
+"gate_bound": -6446.076761912554,
+"closest": [
+54500,
+" Bella"
+],
+"passes": true
+},
+{
+"token": 13485,
+"text": "HL",
+"certified": true,
+"margin": 0.5589017383659122,
+"gate_bound": -6752.534506946801,
+"closest": [
+3825,
+"GL"
+],
+"passes": true
+},
+{
+"token": 52148,
+"text": "HM",
+"certified": true,
+"margin": 0.5266346012302452,
+"gate_bound": -6342.891003966331,
+"closest": [
+96852,
+".scenes"
+],
+"passes": true
+},
+{
+"token": 43165,
+"text": "HN",
+"certified": true,
+"margin": 0.5901736713171768,
+"gate_bound": -7114.795723676681,
+"closest": [
+98092,
+"Ny"
+],
+"passes": true
+},
+{
+"token": 23818,
+"text": "HO",
+"certified": true,
+"margin": 0.4193434445809187,
+"gate_bound": -5018.693826720118,
+"closest": [
+51394,
+".walk"
+],
+"passes": true
+},
+{
+"token": 6610,
+"text": "HP",
+"certified": true,
+"margin": 0.4434834283442372,
+"gate_bound": -5300.320316076278,
+"closest": [
+3168,
+" THE"
+],
+"passes": true
+},
+{
+"token": 89619,
+"text": "HQ",
+"certified": true,
+"margin": 0.4866581859717239,
+"gate_bound": -5853.089937865733,
+"closest": [
+126383,
+"\u0633\u0648"
+],
+"passes": true
+},
+{
+"token": 17088,
+"text": "HR",
+"certified": true,
+"margin": 0.4382974963838348,
+"gate_bound": -5262.237397715448,
+"closest": [
+73709,
+" transcend"
+],
+"passes": true
+},
+{
+"token": 11961,
+"text": "HS",
+"certified": true,
+"margin": 0.4886933457022583,
+"gate_bound": -5897.46677917242,
+"closest": [
+3506,
+"DB"
+],
+"passes": true
+},
+{
+"token": 2545,
+"text": "HT",
+"certified": true,
+"margin": 0.5465416737930967,
+"gate_bound": -6589.2192034721365,
+"closest": [
+1348,
+"ET"
+],
+"passes": true
+},
+{
+"token": 88014,
+"text": "HU",
+"certified": true,
+"margin": 0.6446270985816648,
+"gate_bound": -7796.441212058066,
+"closest": [
+7744,
+" pd"
+],
+"passes": true
+},
+{
+"token": 78196,
+"text": "HV",
+"certified": true,
+"margin": 0.4280742646355959,
+"gate_bound": -5104.512264490127,
+"closest": [
+20064,
+"\u0633"
+],
+"passes": true
+},
+{
+"token": 38252,
+"text": "HW",
+"certified": true,
+"margin": 0.5404243081615377,
+"gate_bound": -6500.540575236081,
+"closest": [
+56790,
+" swings"
+],
+"passes": true
+},
+{
+"token": 60845,
+"text": "HX",
+"certified": true,
+"margin": 0.539402023037594,
+"gate_bound": -6507.791112661361,
+"closest": [
+31679,
+"Hook"
+],
+"passes": true
+},
+{
+"token": 48852,
+"text": "HY",
+"certified": true,
+"margin": 0.5021232691501617,
+"gate_bound": -6037.5716218948355,
+"closest": [
+57447,
+"HK"
+],
+"passes": true
+},
+{
+"token": 61759,
+"text": "HZ",
+"certified": true,
+"margin": 0.5233606081994103,
+"gate_bound": -6324.0877079963675,
+"closest": [
+41613,
+"Assignment"
+],
+"passes": true
+},
+{
+"token": 5863,
+"text": "IA",
+"certified": true,
+"margin": 0.5026632066342646,
+"gate_bound": -6049.762225985526,
+"closest": [
+82152,
+"ewis"
+],
+"passes": true
+},
+{
+"token": 3256,
+"text": "IB",
+"certified": true,
+"margin": 0.5248066261019981,
+"gate_bound": -6307.86765795946,
+"closest": [
+112688,
+"\u773c\u770b"
+],
+"passes": true
+},
+{
+"token": 1317,
+"text": "IC",
+"certified": true,
+"margin": 0.5301986656637844,
+"gate_bound": -6377.206253528594,
+"closest": [
+110585,
+"\u6d88\u706d"
+],
+"passes": true
+},
+{
+"token": 915,
+"text": "ID",
+"certified": true,
+"margin": 0.5750658157886755,
+"gate_bound": -6930.088260889052,
+"closest": [
+68739,
+" \ufffd"
+],
+"passes": true
+},
+{
+"token": 5371,
+"text": "IE",
+"certified": true,
+"margin": 0.4910007571533612,
+"gate_bound": -5912.905065447091,
+"closest": [
+5863,
+"IA"
+],
+"passes": true
+},
+{
+"token": 2773,
+"text": "IF",
+"certified": true,
+"margin": 0.4812018294358616,
+"gate_bound": -5796.797524929046,
+"closest": [
+312,
+" re"
+],
+"passes": true
+},
+{
+"token": 1914,
+"text": "IG",
+"certified": true,
+"margin": 0.5387206418798692,
+"gate_bound": -6486.294195860623,
+"closest": [
+12776,
+"sup"
+],
+"passes": true
+},
+{
+"token": 75023,
+"text": "IH",
+"certified": true,
+"margin": 0.534866543613427,
+"gate_bound": -6444.724235773086,
+"closest": [
+39,
+"H"
+],
+"passes": true
+},
+{
+"token": 5543,
+"text": "II",
+"certified": true,
+"margin": 0.5495482657474768,
+"gate_bound": -6626.80685520172,
+"closest": [
+2121,
+"As"
+],
+"passes": true
+},
+{
+"token": 76686,
+"text": "IJ",
+"certified": true,
+"margin": 0.4987923087160572,
+"gate_bound": -6007.176571726798,
+"closest": [
+34803,
+" inode"
+],
+"passes": true
+},
+{
+"token": 28561,
+"text": "IK",
+"certified": true,
+"margin": 0.5773263063289252,
+"gate_bound": -6962.956233143806,
+"closest": [
+26567,
+"Apple"
+],
+"passes": true
+},
+{
+"token": 1715,
+"text": "IL",
+"certified": true,
+"margin": 0.5483639827878092,
+"gate_bound": -6615.780260324477,
+"closest": [
+374,
+" is"
+],
+"passes": true
+},
+{
+"token": 1791,
+"text": "IM",
+"certified": true,
+"margin": 0.5174827223587004,
+"gate_bound": -6217.890624284743,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 687,
+"text": "IN",
+"certified": true,
+"margin": 0.5768626743626378,
+"gate_bound": -6959.911679893731,
+"closest": [
+83106,
+"InInspector"
+],
+"passes": true
+},
+{
+"token": 3810,
+"text": "IO",
+"certified": true,
+"margin": 0.5035537027925723,
+"gate_bound": -6069.361308693885,
+"closest": [
+99158,
+"\ufffd"
+],
+"passes": true
+},
+{
+"token": 3298,
+"text": "IP",
+"certified": true,
+"margin": 0.5183412385387253,
+"gate_bound": -6244.001241683959,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 61950,
+"text": "IQ",
+"certified": true,
+"margin": 0.5607819818603635,
+"gate_bound": -6762.871468663215,
+"closest": [
+125723,
+" y\u00fcz"
+],
+"passes": true
+},
+{
+"token": 2801,
+"text": "IR",
+"certified": true,
+"margin": 0.5042309223025818,
+"gate_bound": -6069.376208290457,
+"closest": [
+2917,
+" \"\\"
+],
+"passes": true
+},
+{
+"token": 1637,
+"text": "IS",
+"certified": true,
+"margin": 0.5275240480374009,
+"gate_bound": -6352.830751657485,
+"closest": [
+40038,
+"Released"
+],
+"passes": true
+},
+{
+"token": 952,
+"text": "IT",
+"certified": true,
+"margin": 0.5716145129241601,
+"gate_bound": -6901.429472684859,
+"closest": [
+7633,
+"draw"
+],
+"passes": true
+},
+{
+"token": 80000,
+"text": "IU",
+"certified": true,
+"margin": 0.541473048535639,
+"gate_bound": -6504.198792923241,
+"closest": [
+40,
+"I"
+],
+"passes": true
+},
+{
+"token": 3090,
+"text": "IV",
+"certified": true,
+"margin": 0.5506539097851108,
+"gate_bound": -6650.325926303863,
+"closest": [
+119230,
+"\u589f"
+],
+"passes": true
+},
+{
+"token": 81296,
+"text": "IW",
+"certified": true,
+"margin": 0.4611592224540935,
+"gate_bound": -5537.0240008831015,
+"closest": [
+46010,
+"EV"
+],
+"passes": true
+},
+{
+"token": 5396,
+"text": "IX",
+"certified": true,
+"margin": 0.5475474532653738,
+"gate_bound": -6606.457236289977,
+"closest": [
+3257,
+"EX"
+],
+"passes": true
+},
+{
+"token": 2843,
+"text": "IZ",
+"certified": true,
+"margin": 0.5802156103466918,
+"gate_bound": -6997.428461551665,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 44180,
+"text": "JA",
+"certified": true,
+"margin": 0.49688891913947153,
+"gate_bound": -5957.6780927181235,
+"closest": [
+68316,
+"WK"
+],
+"passes": true
+},
+{
+"token": 46107,
+"text": "JB",
+"certified": true,
+"margin": 0.5454707533680756,
+"gate_bound": -6572.86956167221,
+"closest": [
+5121,
+".Ex"
+],
+"passes": true
+},
+{
+"token": 58367,
+"text": "JC",
+"certified": true,
+"margin": 0.5567719941425218,
+"gate_bound": -6715.354176505002,
+"closest": [
+31378,
+"kc"
+],
+"passes": true
+},
+{
+"token": 49915,
+"text": "JD",
+"certified": true,
+"margin": 0.47630142713002094,
+"gate_bound": -5737.056698322295,
+"closest": [
+3923,
+"yl"
+],
+"passes": true
+},
+{
+"token": 40329,
+"text": "JE",
+"certified": true,
+"margin": 0.4931228465744733,
+"gate_bound": -5936.4401772618285,
+"closest": [
+105840,
+"\u590d\u5408"
+],
+"passes": true
+},
+{
+"token": 45064,
+"text": "JI",
+"certified": true,
+"margin": 0.5168385736107245,
+"gate_bound": -6225.108956466428,
+"closest": [
+60155,
+"OX"
+],
+"passes": true
+},
+{
+"token": 63391,
+"text": "JJ",
+"certified": true,
+"margin": 0.558569770930299,
+"gate_bound": -6737.799981832503,
+"closest": [
+79985,
+"orsch"
+],
+"passes": true
+},
+{
+"token": 34070,
+"text": "JK",
+"certified": true,
+"margin": 0.5468744055496446,
+"gate_bound": -6585.908717632293,
+"closest": [
+18404,
+" presents"
+],
+"passes": true
+},
+{
+"token": 89378,
+"text": "JM",
+"certified": true,
+"margin": 0.532728168225588,
+"gate_bound": -6431.082389235496,
+"closest": [
+14132,
+" habit"
+],
+"passes": true
+},
+{
+"token": 26145,
+"text": "JO",
+"certified": true,
+"margin": 0.49122944378856476,
+"gate_bound": -5907.060735344886,
+"closest": [
+1075,
+" like"
+],
+"passes": true
+},
+{
+"token": 27188,
+"text": "JP",
+"certified": true,
+"margin": 0.494527556133706,
+"gate_bound": -5945.601996600627,
+"closest": [
+87118,
+" jb"
+],
+"passes": true
+},
+{
+"token": 84692,
+"text": "JR",
+"certified": true,
+"margin": 0.5607196221637519,
+"gate_bound": -6757.163852989673,
+"closest": [
+104298,
+"\u4e00\u5f20"
+],
+"passes": true
+},
+{
+"token": 12545,
+"text": "JS",
+"certified": true,
+"margin": 0.5288186302516739,
+"gate_bound": -6366.438123703002,
+"closest": [
+42241,
+"hall"
+],
+"passes": true
+},
+{
+"token": 81181,
+"text": "JT",
+"certified": true,
+"margin": 0.5318746598902316,
+"gate_bound": -6403.886213779449,
+"closest": [
+100683,
+"\u53d7\u5230"
+],
+"passes": true
+},
+{
+"token": 77891,
+"text": "JV",
+"certified": true,
+"margin": 0.5684551358246597,
+"gate_bound": -6860.338740706443,
+"closest": [
+104941,
+"\u6c6a"
+],
+"passes": true
+},
+{
+"token": 26444,
+"text": "KA",
+"certified": true,
+"margin": 0.541055162636903,
+"gate_bound": -6517.983458355068,
+"closest": [
+22578,
+" PI"
+],
+"passes": true
+},
+{
+"token": 29862,
+"text": "KB",
+"certified": true,
+"margin": 0.517920505787721,
+"gate_bound": -6222.417541652917,
+"closest": [
+40207,
+" credential"
+],
+"passes": true
+},
+{
+"token": 64638,
+"text": "KC",
+"certified": true,
+"margin": 0.4485931071966761,
+"gate_bound": -5384.143878817557,
+"closest": [
+101094,
+"\u53d6\u5f97"
+],
+"passes": true
+},
+{
+"token": 89609,
+"text": "KD",
+"certified": true,
+"margin": 0.4942997338315104,
+"gate_bound": -5949.940420925616,
+"closest": [
+7953,
+" como"
+],
+"passes": true
+},
+{
+"token": 3390,
+"text": "KE",
+"certified": true,
+"margin": 0.5043095389354794,
+"gate_bound": -6063.313651472329,
+"closest": [
+19238,
+"(O"
+],
+"passes": true
+},
+{
+"token": 65008,
+"text": "KF",
+"certified": true,
+"margin": 0.5703946814507471,
+"gate_bound": -6866.856927633285,
+"closest": [
+99394,
+"\u535a"
+],
+"passes": true
+},
+{
+"token": 42916,
+"text": "KG",
+"certified": true,
+"margin": 0.5330649485929991,
+"gate_bound": -6429.3318823203435,
+"closest": [
+147868,
+"\u01a8"
+],
+"passes": true
+},
+{
+"token": 75729,
+"text": "KH",
+"certified": true,
+"margin": 0.5289013707130733,
+"gate_bound": -6360.528959572314,
+"closest": [
+55918,
+" semaphore"
+],
+"passes": true
+},
+{
+"token": 80971,
+"text": "KI",
+"certified": true,
+"margin": 0.5281747487638027,
+"gate_bound": -6357.589783757924,
+"closest": [
+27513,
+" dl"
+],
+"passes": true
+},
+{
+"token": 50457,
+"text": "KK",
+"certified": true,
+"margin": 0.4614697806352387,
+"gate_bound": -5553.47172987461,
+"closest": [
+72791,
+"(PATH"
+],
+"passes": true
+},
+{
+"token": 52983,
+"text": "KL",
+"certified": true,
+"margin": 0.5495826419627338,
+"gate_bound": -6631.574530363082,
+"closest": [
+17366,
+"etr"
+],
+"passes": true
+},
+{
+"token": 65651,
+"text": "KM",
+"certified": true,
+"margin": 0.5480417214143839,
+"gate_bound": -6614.009256839751,
+"closest": [
+17740,
+"_inst"
+],
+"passes": true
+},
+{
+"token": 17155,
+"text": "KN",
+"certified": true,
+"margin": 0.4885941303567683,
+"gate_bound": -5871.508400917052,
+"closest": [
+119335,
+"\u80ae"
+],
+"passes": true
+},
+{
+"token": 54947,
+"text": "KO",
+"certified": true,
+"margin": 0.5057429836483884,
+"gate_bound": -6094.029492080211,
+"closest": [
+101990,
+"\u7684\u65b9\u5f0f"
+],
+"passes": true
+},
+{
+"token": 65036,
+"text": "KP",
+"certified": true,
+"margin": 0.5408170738331407,
+"gate_bound": -6522.410656392573,
+"closest": [
+1842,
+" et"
+],
+"passes": true
+},
+{
+"token": 61884,
+"text": "KR",
+"certified": true,
+"margin": 0.5038520928213339,
+"gate_bound": -6088.716065764426,
+"closest": [
+2342,
+"ves"
+],
+"passes": true
+},
+{
+"token": 40449,
+"text": "KS",
+"certified": true,
+"margin": 0.552889657887637,
+"gate_bound": -6664.353113960474,
+"closest": [
+134922,
+" \u041f\u043e\u043b"
+],
+"passes": true
+},
+{
+"token": 33539,
+"text": "KT",
+"certified": true,
+"margin": 0.5201893800833839,
+"gate_bound": -6267.565868943929,
+"closest": [
+56410,
+".hamcrest"
+],
+"passes": true
+},
+{
+"token": 82707,
+"text": "KV",
+"certified": true,
+"margin": 0.5323731357824685,
+"gate_bound": -6392.306527137755,
+"closest": [
+36562,
+"Maps"
+],
+"passes": true
+},
+{
+"token": 78610,
+"text": "KW",
+"certified": true,
+"margin": 0.5332918352205205,
+"gate_bound": -6425.423378586768,
+"closest": [
+13455,
+"ilation"
+],
+"passes": true
+},
+{
+"token": 76585,
+"text": "KY",
+"certified": true,
+"margin": 0.5246735825586425,
+"gate_bound": -6307.810124158858,
+"closest": [
+55754,
+"lage"
+],
+"passes": true
+},
+{
+"token": 17845,
+"text": "LA",
+"certified": true,
+"margin": 0.5726280741099967,
+"gate_bound": -6939.733583211898,
+"closest": [
+77343,
+".ev"
+],
+"passes": true
+},
+{
+"token": 34068,
+"text": "LB",
+"certified": true,
+"margin": 0.5460627891383414,
+"gate_bound": -6574.101642489432,
+"closest": [
+50341,
+" dois"
+],
+"passes": true
+},
+{
+"token": 8556,
+"text": "LC",
+"certified": true,
+"margin": 0.5415605865421562,
+"gate_bound": -6528.2534741163245,
+"closest": [
+2725,
+" invest"
+],
+"passes": true
+},
+{
+"token": 12335,
+"text": "LD",
+"certified": true,
+"margin": 0.5523447294060644,
+"gate_bound": -6671.985006809234,
+"closest": [
+125068,
+"\ub2e8"
+],
+"passes": true
+},
+{
+"token": 867,
+"text": "LE",
+"certified": true,
+"margin": 0.5701944273995367,
+"gate_bound": -6922.739192008971,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 22609,
+"text": "LF",
+"certified": true,
+"margin": 0.5016395077364738,
+"gate_bound": -6045.646069243549,
+"closest": [
+10808,
+"TF"
+],
+"passes": true
+},
+{
+"token": 47130,
+"text": "LG",
+"certified": true,
+"margin": 0.49931475106560524,
+"gate_bound": -6005.504384160041,
+"closest": [
+124953,
+"\u0644\u0627\u0642"
+],
+"passes": true
+},
+{
+"token": 18537,
+"text": "LI",
+"certified": true,
+"margin": 0.5066769876093002,
+"gate_bound": -6118.028897441923,
+"closest": [
+134154,
+" \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648"
+],
+"passes": true
+},
+{
+"token": 92963,
+"text": "LK",
+"certified": true,
+"margin": 0.4675922630986952,
+"gate_bound": -5647.933429926633,
+"closest": [
+106518,
+"\u846c"
+],
+"passes": true
+},
+{
+"token": 4086,
+"text": "LL",
+"certified": true,
+"margin": 0.49677967387353283,
+"gate_bound": -5947.460167825221,
+"closest": [
+1374,
+" Ex"
+],
+"passes": true
+},
+{
+"token": 10994,
+"text": "LM",
+"certified": true,
+"margin": 0.4983149211052697,
+"gate_bound": -5993.643082365393,
+"closest": [
+104731,
+"\u7384"
+],
+"passes": true
+},
+{
+"token": 50216,
+"text": "LN",
+"certified": true,
+"margin": 0.5045777786374895,
+"gate_bound": -6066.795996665954,
+"closest": [
+68394,
+" Vanity"
+],
+"passes": true
+},
+{
+"token": 1593,
+"text": "LO",
+"certified": true,
+"margin": 0.5054080136860392,
+"gate_bound": -6094.141232490539,
+"closest": [
+57575,
+" speeding"
+],
+"passes": true
+},
+{
+"token": 12567,
+"text": "LP",
+"certified": true,
+"margin": 0.4576311667537425,
+"gate_bound": -5493.798669934272,
+"closest": [
+26410,
+" Bright"
+],
+"passes": true
+},
+{
+"token": 20117,
+"text": "LR",
+"certified": true,
+"margin": 0.5261327989991124,
+"gate_bound": -6343.038828089832,
+"closest": [
+59490,
+" Ist"
+],
+"passes": true
+},
+{
+"token": 7268,
+"text": "LS",
+"certified": true,
+"margin": 0.5539496991328698,
+"gate_bound": -6667.4394466876975,
+"closest": [
+8541,
+" permissions"
+],
+"passes": true
+},
+{
+"token": 27404,
+"text": "LT",
+"certified": true,
+"margin": 0.534734200546429,
+"gate_bound": -6431.684700765646,
+"closest": [
+10531,
+"MO"
+],
+"passes": true
+},
+{
+"token": 23236,
+"text": "LU",
+"certified": true,
+"margin": 0.5079199966108985,
+"gate_bound": -6125.669723272323,
+"closest": [
+20868,
+"inh"
+],
+"passes": true
+},
+{
+"token": 40258,
+"text": "LV",
+"certified": true,
+"margin": 0.5176188816482223,
+"gate_bound": -6239.941589117049,
+"closest": [
+16985,
+"TD"
+],
+"passes": true
+},
+{
+"token": 8932,
+"text": "LY",
+"certified": true,
+"margin": 0.4566395982459286,
+"gate_bound": -5501.881066799163,
+"closest": [
+146747,
+"\ud835\udc46"
+],
+"passes": true
+},
+{
+"token": 4835,
+"text": "MA",
+"certified": true,
+"margin": 0.46510676053111893,
+"gate_bound": -5589.441130518912,
+"closest": [
+700,
+" out"
+],
+"passes": true
+},
+{
+"token": 8412,
+"text": "MB",
+"certified": true,
+"margin": 0.5215678772655797,
+"gate_bound": -6291.066257476806,
+"closest": [
+7462,
+"ME"
+],
+"passes": true
+},
+{
+"token": 11604,
+"text": "MC",
+"certified": true,
+"margin": 0.5259557410440265,
+"gate_bound": -6334.566115260123,
+"closest": [
+3355,
+" ''"
+],
+"passes": true
+},
+{
+"token": 6076,
+"text": "MD",
+"certified": true,
+"margin": 0.4488585658538051,
+"gate_bound": -5402.161960601806,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 7462,
+"text": "ME",
+"certified": true,
+"margin": 0.5179362466639408,
+"gate_bound": -6224.455694317817,
+"closest": [
+11073,
+"\u043b\u0438"
+],
+"passes": true
+},
+{
+"token": 31607,
+"text": "MF",
+"certified": true,
+"margin": 0.5159883376563326,
+"gate_bound": -6205.853592544793,
+"closest": [
+43924,
+" Lay"
+],
+"passes": true
+},
+{
+"token": 31939,
+"text": "MG",
+"certified": true,
+"margin": 0.5093965410307303,
+"gate_bound": -6154.928774356841,
+"closest": [
+103329,
+"\u7261"
+],
+"passes": true
+},
+{
+"token": 48202,
+"text": "MH",
+"certified": true,
+"margin": 0.4348702377005017,
+"gate_bound": -5222.996736735105,
+"closest": [
+69701,
+"ellschaft"
+],
+"passes": true
+},
+{
+"token": 9773,
+"text": "MI",
+"certified": true,
+"margin": 0.5526662161698508,
+"gate_bound": -6654.527054667472,
+"closest": [
+59763,
+"_MI"
+],
+"passes": true
+},
+{
+"token": 77732,
+"text": "MJ",
+"certified": true,
+"margin": 0.5297408953896351,
+"gate_bound": -6386.654205083846,
+"closest": [
+8835,
+"\u00e2"
+],
+"passes": true
+},
+{
+"token": 44140,
+"text": "MK",
+"certified": true,
+"margin": 0.5791344316564846,
+"gate_bound": -6993.018873697146,
+"closest": [
+21818,
+" instantly"
+],
+"passes": true
+},
+{
+"token": 2668,
+"text": "ML",
+"certified": true,
+"margin": 0.5215444422402442,
+"gate_bound": -6297.557914510368,
+"closest": [
+99458,
+"\u7eb3"
+],
+"passes": true
+},
+{
+"token": 8035,
+"text": "MM",
+"certified": true,
+"margin": 0.47436386607134895,
+"gate_bound": -5703.918312706052,
+"closest": [
+17035,
+" Miller"
+],
+"passes": true
+},
+{
+"token": 55181,
+"text": "MN",
+"certified": true,
+"margin": 0.4722317273242664,
+"gate_bound": -5670.607166022061,
+"closest": [
+120725,
+"\u5043"
+],
+"passes": true
+},
+{
+"token": 10531,
+"text": "MO",
+"certified": true,
+"margin": 0.5324126405831375,
+"gate_bound": -6413.57109799981,
+"closest": [
+22586,
+" Mitch"
+],
+"passes": true
+},
+{
+"token": 5781,
+"text": "MP",
+"certified": true,
+"margin": 0.48626618036114255,
+"gate_bound": -5841.996267020701,
+"closest": [
+5183,
+"den"
+],
+"passes": true
+},
+{
+"token": 35169,
+"text": "MQ",
+"certified": true,
+"margin": 0.5045754276688137,
+"gate_bound": -6075.660275295376,
+"closest": [
+82938,
+" Economist"
+],
+"passes": true
+},
+{
+"token": 18446,
+"text": "MR",
+"certified": true,
+"margin": 0.548529891610879,
+"gate_bound": -6614.460861444472,
+"closest": [
+44268,
+"MER"
+],
+"passes": true
+},
+{
+"token": 4826,
+"text": "MS",
+"certified": true,
+"margin": 0.5311257988560283,
+"gate_bound": -6402.175099253654,
+"closest": [
+5626,
+"DC"
+],
+"passes": true
+},
+{
+"token": 8505,
+"text": "MT",
+"certified": true,
+"margin": 0.4102548417223308,
+"gate_bound": -4908.5192053318015,
+"closest": [
+148971,
+"\u091d"
+],
+"passes": true
+},
+{
+"token": 59174,
+"text": "MU",
+"certified": true,
+"margin": 0.5800305712999143,
+"gate_bound": -6998.128717303275,
+"closest": [
+15204,
+"TA"
+],
+"passes": true
+},
+{
+"token": 66626,
+"text": "MV",
+"certified": true,
+"margin": 0.49314172690022406,
+"gate_bound": -5930.246114969253,
+"closest": [
+7356,
+"(args"
+],
+"passes": true
+},
+{
+"token": 54173,
+"text": "MW",
+"certified": true,
+"margin": 0.4264180351707253,
+"gate_bound": -5111.5583049058905,
+"closest": [
+84875,
+"(Properties"
+],
+"passes": true
+},
+{
+"token": 29423,
+"text": "MX",
+"certified": true,
+"margin": 0.5021665173830064,
+"gate_bound": -6047.643830776214,
+"closest": [
+40940,
+".jsx"
+],
+"passes": true
+},
+{
+"token": 19159,
+"text": "MY",
+"certified": true,
+"margin": 0.4717949574073628,
+"gate_bound": -5654.790792942046,
+"closest": [
+102591,
+"\u5b99"
+],
+"passes": true
+},
+{
+"token": 96988,
+"text": "MZ",
+"certified": true,
+"margin": 0.5382850511799047,
+"gate_bound": -6496.135839819907,
+"closest": [
+113861,
+"\u63a8\u8350\u9605\u8bfb"
+],
+"passes": true
+},
+{
+"token": 7326,
+"text": "NA",
+"certified": true,
+"margin": 0.517344700964951,
+"gate_bound": -6243.261662602424,
+"closest": [
+8996,
+"NO"
+],
+"passes": true
+},
+{
+"token": 33342,
+"text": "NB",
+"certified": true,
+"margin": 0.5080243759910962,
+"gate_bound": -6113.333471238612,
+"closest": [
+35221,
+" prost"
+],
+"passes": true
+},
+{
+"token": 9949,
+"text": "NC",
+"certified": true,
+"margin": 0.5570547918877593,
+"gate_bound": -6716.549635887145,
+"closest": [
+1016,
+"nc"
+],
+"passes": true
+},
+{
+"token": 8065,
+"text": "ND",
+"certified": true,
+"margin": 0.5258405874162978,
+"gate_bound": -6323.571032047271,
+"closest": [
+6408,
+"NT"
+],
+"passes": true
+},
+{
+"token": 3944,
+"text": "NE",
+"certified": true,
+"margin": 0.5362297347738991,
+"gate_bound": -6456.733571231364,
+"closest": [
+124116,
+"\u05e9\u05d4"
+],
+"passes": true
+},
+{
+"token": 38067,
+"text": "NF",
+"certified": true,
+"margin": 0.48781707777212885,
+"gate_bound": -5884.345483541488,
+"closest": [
+17357,
+"PRE"
+],
+"passes": true
+},
+{
+"token": 6140,
+"text": "NG",
+"certified": true,
+"margin": 0.5673157579791657,
+"gate_bound": -6849.345592916011,
+"closest": [
+81777,
+" Spirits"
+],
+"passes": true
+},
+{
+"token": 51271,
+"text": "NH",
+"certified": true,
+"margin": 0.48826491510797887,
+"gate_bound": -5880.191330075263,
+"closest": [
+124061,
+"\u0642\u0629"
+],
+"passes": true
+},
+{
+"token": 14912,
+"text": "NI",
+"certified": true,
+"margin": 0.5132987523723093,
+"gate_bound": -6183.47333741188,
+"closest": [
+3944,
+"NE"
+],
+"passes": true
+},
+{
+"token": 86986,
+"text": "NJ",
+"certified": true,
+"margin": 0.5049024127815094,
+"gate_bound": -6068.399082660674,
+"closest": [
+82965,
+"\ub978"
+],
+"passes": true
+},
+{
+"token": 76180,
+"text": "NK",
+"certified": true,
+"margin": 0.5515232862374541,
+"gate_bound": -6642.396451234817,
+"closest": [
+18518,
+"idity"
+],
+"passes": true
+},
+{
+"token": 30042,
+"text": "NL",
+"certified": true,
+"margin": 0.5154495056528953,
+"gate_bound": -6203.137415558099,
+"closest": [
+14664,
+".loc"
+],
+"passes": true
+},
+{
+"token": 37325,
+"text": "NM",
+"certified": true,
+"margin": 0.41065442401982316,
+"gate_bound": -4926.103657722472,
+"closest": [
+36326,
+"NV"
+],
+"passes": true
+},
+{
+"token": 9745,
+"text": "NN",
+"certified": true,
+"margin": 0.5526775122473403,
+"gate_bound": -6668.810774445533,
+"closest": [
+22547,
+" encontr"
+],
+"passes": true
+},
+{
+"token": 8996,
+"text": "NO",
+"certified": true,
+"margin": 0.5412991390477665,
+"gate_bound": -6528.034116506576,
+"closest": [
+100900,
+"\u758f"
+],
+"passes": true
+},
+{
+"token": 26227,
+"text": "NP",
+"certified": true,
+"margin": 0.4303541996789376,
+"gate_bound": -5147.819722414016,
+"closest": [
+78586,
+"\u0435\u043d\u044b"
+],
+"passes": true
+},
+{
+"token": 26319,
+"text": "NR",
+"certified": true,
+"margin": 0.5610168166777251,
+"gate_bound": -6738.31988286972,
+"closest": [
+650,
+" un"
+],
+"passes": true
+},
+{
+"token": 2448,
+"text": "NS",
+"certified": true,
+"margin": 0.51707988394343,
+"gate_bound": -6242.262582719325,
+"closest": [
+12464,
+".appendChild"
+],
+"passes": true
+},
+{
+"token": 6408,
+"text": "NT",
+"certified": true,
+"margin": 0.5874274742270198,
+"gate_bound": -7091.281730055808,
+"closest": [
+13569,
+" rail"
+],
+"passes": true
+},
+{
+"token": 3926,
+"text": "NU",
+"certified": true,
+"margin": 0.4633340188376367,
+"gate_bound": -5560.554457902907,
+"closest": [
+92429,
+"lac"
+],
+"passes": true
+},
+{
+"token": 36326,
+"text": "NV",
+"certified": true,
+"margin": 0.505817804582201,
+"gate_bound": -6076.013441264628,
+"closest": [
+77858,
+"Assembler"
+],
+"passes": true
+},
+{
+"token": 69214,
+"text": "NW",
+"certified": true,
+"margin": 0.5634819456562359,
+"gate_bound": -6785.465644121169,
+"closest": [
+16524,
+"DL"
+],
+"passes": true
+},
+{
+"token": 43304,
+"text": "NX",
+"certified": true,
+"margin": 0.4738007407876679,
+"gate_bound": -5688.466731548308,
+"closest": [
+11760,
+" Vict"
+],
+"passes": true
+},
+{
+"token": 23054,
+"text": "NY",
+"certified": true,
+"margin": 0.4997169949453002,
+"gate_bound": -6004.839285090565,
+"closest": [
+109162,
+"\u9886\u5148\u7684"
+],
+"passes": true
+},
+{
+"token": 69930,
+"text": "NZ",
+"certified": true,
+"margin": 0.4831798752542772,
+"gate_bound": -5804.512707114219,
+"closest": [
+84121,
+".lazy"
+],
+"passes": true
+},
+{
+"token": 41339,
+"text": "OA",
+"certified": true,
+"margin": 0.5413876374570686,
+"gate_bound": -6506.637823581695,
+"closest": [
+7125,
+"Op"
+],
+"passes": true
+},
+{
+"token": 20608,
+"text": "OB",
+"certified": true,
+"margin": 0.5136091888514634,
+"gate_bound": -6184.89894247055,
+"closest": [
+66308,
+"Od"
+],
+"passes": true
+},
+{
+"token": 7612,
+"text": "OC",
+"certified": true,
+"margin": 0.5529235159895471,
+"gate_bound": -6665.805798683315,
+"closest": [
+60583,
+" JC"
+],
+"passes": true
+},
+{
+"token": 2069,
+"text": "OD",
+"certified": true,
+"margin": 0.563065409217092,
+"gate_bound": -6800.097561359405,
+"closest": [
+69476,
+" unintention"
+],
+"passes": true
+},
+{
+"token": 52865,
+"text": "OE",
+"certified": true,
+"margin": 0.5589543990064317,
+"gate_bound": -6739.8028312921515,
+"closest": [
+69027,
+"/save"
+],
+"passes": true
+},
+{
+"token": 12483,
+"text": "OF",
+"certified": true,
+"margin": 0.5963760618422215,
+"gate_bound": -7187.335142076015,
+"closest": [
+12660,
+"ova"
+],
+"passes": true
+},
+{
+"token": 12223,
+"text": "OG",
+"certified": true,
+"margin": 0.5531031969054054,
+"gate_bound": -6679.2830269634715,
+"closest": [
+35502,
+".setHorizontal"
+],
+"passes": true
+},
+{
+"token": 46761,
+"text": "OH",
+"certified": true,
+"margin": 0.5973760918735179,
+"gate_bound": -7202.3086833655825,
+"closest": [
+7644,
+"(X"
+],
+"passes": true
+},
+{
+"token": 79781,
+"text": "OI",
+"certified": true,
+"margin": 0.5979652012588953,
+"gate_bound": -7206.659845054149,
+"closest": [
+34842,
+"compatible"
+],
+"passes": true
+},
+{
+"token": 3925,
+"text": "OK",
+"certified": true,
+"margin": 0.5434040518632495,
+"gate_bound": -6527.7147154808035,
+"closest": [
+11502,
+" consumer"
+],
+"passes": true
+},
+{
+"token": 1930,
+"text": "OL",
+"certified": true,
+"margin": 0.5561854770272677,
+"gate_bound": -6696.465326309203,
+"closest": [
+15294,
+" shoes"
+],
+"passes": true
+},
+{
+"token": 1898,
+"text": "OM",
+"certified": true,
+"margin": 0.5564573280812836,
+"gate_bound": -6717.885835886001,
+"closest": [
+23836,
+"\u533a"
+],
+"passes": true
+},
+{
+"token": 711,
+"text": "ON",
+"certified": true,
+"margin": 0.55615606222954,
+"gate_bound": -6698.433306574821,
+"closest": [
+55514,
+" reviewer"
+],
+"passes": true
+},
+{
+"token": 19499,
+"text": "OO",
+"certified": true,
+"margin": 0.603647993890151,
+"gate_bound": -7277.478133045136,
+"closest": [
+86818,
+" OO"
+],
+"passes": true
+},
+{
+"token": 3067,
+"text": "OP",
+"certified": true,
+"margin": 0.5828930222934268,
+"gate_bound": -7016.009742856025,
+"closest": [
+13994,
+" hall"
+],
+"passes": true
+},
+{
+"token": 868,
+"text": "OR",
+"certified": true,
+"margin": 0.5577633518093139,
+"gate_bound": -6751.697202682494,
+"closest": [
+127601,
+"\uc13c"
+],
+"passes": true
+},
+{
+"token": 3126,
+"text": "OS",
+"certified": true,
+"margin": 0.5405498643215744,
+"gate_bound": -6504.783325791358,
+"closest": [
+1027,
+"++"
+],
+"passes": true
+},
+{
+"token": 1793,
+"text": "OT",
+"certified": true,
+"margin": 0.5178971689547787,
+"gate_bound": -6234.075403451919,
+"closest": [
+3516,
+" services"
+],
+"passes": true
+},
+{
+"token": 11922,
+"text": "OU",
+"certified": true,
+"margin": 0.5637254295812307,
+"gate_bound": -6796.89125907421,
+"closest": [
+40243,
+" DET"
+],
+"passes": true
+},
+{
+"token": 38957,
+"text": "OV",
+"certified": true,
+"margin": 0.5044518171599786,
+"gate_bound": -6073.793696641921,
+"closest": [
+11418,
+" MO"
+],
+"passes": true
+},
+{
+"token": 3307,
+"text": "OW",
+"certified": true,
+"margin": 0.5343329090216579,
+"gate_bound": -6443.493281602859,
+"closest": [
+46761,
+"OH"
+],
+"passes": true
+},
+{
+"token": 60155,
+"text": "OX",
+"certified": true,
+"margin": 0.584939451629759,
+"gate_bound": -7076.6992257237425,
+"closest": [
+42720,
+"knife"
+],
+"passes": true
+},
+{
+"token": 8041,
+"text": "PA",
+"certified": true,
+"margin": 0.5183107228427857,
+"gate_bound": -6234.814828038215,
+"closest": [
+5863,
+"IA"
+],
+"passes": true
+},
+{
+"token": 40637,
+"text": "PB",
+"certified": true,
+"margin": 0.4370898738656801,
+"gate_bound": -5186.521140098571,
+"closest": [
+11302,
+"aret"
+],
+"passes": true
+},
+{
+"token": 4872,
+"text": "PC",
+"certified": true,
+"margin": 0.4089575693863675,
+"gate_bound": -4893.436635406687,
+"closest": [
+10531,
+"MO"
+],
+"passes": true
+},
+{
+"token": 23025,
+"text": "PD",
+"certified": true,
+"margin": 0.4871101979330384,
+"gate_bound": -5855.585560441016,
+"closest": [
+24828,
+"\tscanf"
+],
+"passes": true
+},
+{
+"token": 1740,
+"text": "PE",
+"certified": true,
+"margin": 0.4620550600719358,
+"gate_bound": -5548.808468043803,
+"closest": [
+100186,
+"\u4e0d\u53ef"
+],
+"passes": true
+},
+{
+"token": 19701,
+"text": "PF",
+"certified": true,
+"margin": 0.539345293875684,
+"gate_bound": -6504.95269678533,
+"closest": [
+107295,
+"\u91cd\u5efa"
+],
+"passes": true
+},
+{
+"token": 11383,
+"text": "PG",
+"certified": true,
+"margin": 0.5346368845795268,
+"gate_bound": -6452.344190210103,
+"closest": [
+34148,
+"TIM"
+],
+"passes": true
+},
+{
+"token": 10842,
+"text": "PH",
+"certified": true,
+"margin": 0.45279900012331104,
+"gate_bound": -5432.003822326659,
+"closest": [
+18569,
+".End"
+],
+"passes": true
+},
+{
+"token": 1893,
+"text": "PI",
+"certified": true,
+"margin": 0.5728882390801148,
+"gate_bound": -6913.029194141737,
+"closest": [
+19179,
+"aug"
+],
+"passes": true
+},
+{
+"token": 94235,
+"text": "PJ",
+"certified": true,
+"margin": 0.5031035032906673,
+"gate_bound": -6059.166883468627,
+"closest": [
+6871,
+" cu"
+],
+"passes": true
+},
+{
+"token": 22242,
+"text": "PK",
+"certified": true,
+"margin": 0.5040016667021384,
+"gate_bound": -6057.533705174922,
+"closest": [
+7123,
+"CP"
+],
+"passes": true
+},
+{
+"token": 2916,
+"text": "PL",
+"certified": true,
+"margin": 0.4309134265912912,
+"gate_bound": -5166.01383447647,
+"closest": [
+55269,
+" explic"
+],
+"passes": true
+},
+{
+"token": 8795,
+"text": "PM",
+"certified": true,
+"margin": 0.4916207969343642,
+"gate_bound": -5911.65366923809,
+"closest": [
+99180,
+"\u6c14"
+],
+"passes": true
+},
+{
+"token": 17896,
+"text": "PN",
+"certified": true,
+"margin": 0.5529691257108511,
+"gate_bound": -6660.871077492832,
+"closest": [
+14629,
+" heads"
+],
+"passes": true
+},
+{
+"token": 2045,
+"text": "PO",
+"certified": true,
+"margin": 0.5484613676225396,
+"gate_bound": -6597.541799306869,
+"closest": [
+88811,
+" el\u0151"
+],
+"passes": true
+},
+{
+"token": 4406,
+"text": "PP",
+"certified": true,
+"margin": 0.45985149963427624,
+"gate_bound": -5515.484418183564,
+"closest": [
+3551,
+"umb"
+],
+"passes": true
+},
+{
+"token": 6480,
+"text": "PR",
+"certified": true,
+"margin": 0.5164956191429949,
+"gate_bound": -6190.194066047668,
+"closest": [
+925,
+"SE"
+],
+"passes": true
+},
+{
+"token": 5012,
+"text": "PS",
+"certified": true,
+"margin": 0.4872449375140674,
+"gate_bound": -5859.204886555671,
+"closest": [
+364,
+" '"
+],
+"passes": true
+},
+{
+"token": 2828,
+"text": "PT",
+"certified": true,
+"margin": 0.48976345407077815,
+"gate_bound": -5889.539898872375,
+"closest": [
+100306,
+"\u7eb5"
+],
+"passes": true
+},
+{
+"token": 6325,
+"text": "PU",
+"certified": true,
+"margin": 0.5141310931742562,
+"gate_bound": -6189.0966086387625,
+"closest": [
+19960,
+" Consult"
+],
+"passes": true
+},
+{
+"token": 48469,
+"text": "PV",
+"certified": true,
+"margin": 0.4759583808595134,
+"gate_bound": -5723.462081685661,
+"closest": [
+9117,
+"PRO"
+],
+"passes": true
+},
+{
+"token": 68123,
+"text": "PW",
+"certified": true,
+"margin": 0.5066718954141473,
+"gate_bound": -6077.337371110915,
+"closest": [
+67200,
+" Seasons"
+],
+"passes": true
+},
+{
+"token": 73812,
+"text": "PX",
+"certified": true,
+"margin": 0.48072776436102554,
+"gate_bound": -5778.1461992263785,
+"closest": [
+18888,
+" Et"
+],
+"passes": true
+},
+{
+"token": 37881,
+"text": "PY",
+"certified": true,
+"margin": 0.43610118544426335,
+"gate_bound": -5228.848911404609,
+"closest": [
+53425,
+" Ley"
+],
+"passes": true
+},
+{
+"token": 47522,
+"text": "QA",
+"certified": true,
+"margin": 0.4544610466581189,
+"gate_bound": -5465.023697406053,
+"closest": [
+22190,
+"\u00f2"
+],
+"passes": true
+},
+{
+"token": 79958,
+"text": "QB",
+"certified": true,
+"margin": 0.5630525862410832,
+"gate_bound": -6785.001295328139,
+"closest": [
+49698,
+"qb"
+],
+"passes": true
+},
+{
+"token": 61042,
+"text": "QC",
+"certified": true,
+"margin": 0.4717637203923179,
+"gate_bound": -5656.412916660308,
+"closest": [
+5580,
+"ja"
+],
+"passes": true
+},
+{
+"token": 98025,
+"text": "QE",
+"certified": true,
+"margin": 0.5020750402722277,
+"gate_bound": -6042.972940295934,
+"closest": [
+24877,
+" Gall"
+],
+"passes": true
+},
+{
+"token": 3588,
+"text": "QL",
+"certified": true,
+"margin": 0.6023440683950148,
+"gate_bound": -7274.808600574731,
+"closest": [
+114626,
+"\u8d2b\u56f0\u5730\u533a"
+],
+"passes": true
+},
+{
+"token": 88878,
+"text": "QM",
+"certified": true,
+"margin": 0.44405760247672876,
+"gate_bound": -5331.549454450606,
+"closest": [
+73500,
+"tener"
+],
+"passes": true
+},
+{
+"token": 87054,
+"text": "QN",
+"certified": true,
+"margin": 0.5537714903251574,
+"gate_bound": -6683.527773872017,
+"closest": [
+32434,
+"-as"
+],
+"passes": true
+},
+{
+"token": 66520,
+"text": "QP",
+"certified": true,
+"margin": 0.5488322625643118,
+"gate_bound": -6594.59493112564,
+"closest": [
+81811,
+" GAM"
+],
+"passes": true
+},
+{
+"token": 48026,
+"text": "QQ",
+"certified": true,
+"margin": 0.5774818114310747,
+"gate_bound": -6964.613561689853,
+"closest": [
+100468,
+"\u6d25"
+],
+"passes": true
+},
+{
+"token": 30465,
+"text": "QR",
+"certified": true,
+"margin": 0.5041603061310354,
+"gate_bound": -6054.45481404662,
+"closest": [
+8280,
+" Gl"
+],
+"passes": true
+},
+{
+"token": 70810,
+"text": "QS",
+"certified": true,
+"margin": 0.5436110230313516,
+"gate_bound": -6535.957652896642,
+"closest": [
+13628,
+" missed"
+],
+"passes": true
+},
+{
+"token": 43678,
+"text": "QT",
+"certified": true,
+"margin": 0.5136749365648017,
+"gate_bound": -6173.443074941634,
+"closest": [
+88,
+"y"
+],
+"passes": true
+},
+{
+"token": 5757,
+"text": "QU",
+"certified": true,
+"margin": 0.45757793173303285,
+"gate_bound": -5491.11419892311,
+"closest": [
+66306,
+".splitext"
+],
+"passes": true
+},
+{
+"token": 5609,
+"text": "RA",
+"certified": true,
+"margin": 0.5181216579082228,
+"gate_bound": -6253.31586921215,
+"closest": [
+506,
+" O"
+],
+"passes": true
+},
+{
+"token": 29259,
+"text": "RB",
+"certified": true,
+"margin": 0.5166835794142537,
+"gate_bound": -6219.570797637104,
+"closest": [
+126362,
+"\u043d\u0435\u0439"
+],
+"passes": true
+},
+{
+"token": 7380,
+"text": "RC",
+"certified": true,
+"margin": 0.5318145656570638,
+"gate_bound": -6398.993402719497,
+"closest": [
+11439,
+".From"
+],
+"passes": true
+},
+{
+"token": 36690,
+"text": "RD",
+"certified": true,
+"margin": 0.5651616467665247,
+"gate_bound": -6823.735513448714,
+"closest": [
+65237,
+"BED"
+],
+"passes": true
+},
+{
+"token": 787,
+"text": "RE",
+"certified": true,
+"margin": 0.5683946596630075,
+"gate_bound": -6857.712465923279,
+"closest": [
+2943,
+" client"
+],
+"passes": true
+},
+{
+"token": 17612,
+"text": "RF",
+"certified": true,
+"margin": 0.43526471180318344,
+"gate_bound": -5222.87232646346,
+"closest": [
+65466,
+"_rf"
+],
+"passes": true
+},
+{
+"token": 32360,
+"text": "RG",
+"certified": true,
+"margin": 0.5169113554584048,
+"gate_bound": -6228.798161149024,
+"closest": [
+99597,
+"\ufffd"
+],
+"passes": true
+},
+{
+"token": 66973,
+"text": "RH",
+"certified": true,
+"margin": 0.49471674724135933,
+"gate_bound": -5943.163922145962,
+"closest": [
+69512,
+"\\Order"
+],
+"passes": true
+},
+{
+"token": 4305,
+"text": "RI",
+"certified": true,
+"margin": 0.5521666499313304,
+"gate_bound": -6651.674679934978,
+"closest": [
+2030,
+" und"
+],
+"passes": true
+},
+{
+"token": 77020,
+"text": "RK",
+"certified": true,
+"margin": 0.5139721131923527,
+"gate_bound": -6195.912880718707,
+"closest": [
+44685,
+"_OPERATION"
+],
+"passes": true
+},
+{
+"token": 4728,
+"text": "RL",
+"certified": true,
+"margin": 0.5455579286100032,
+"gate_bound": -6579.44719672203,
+"closest": [
+36268,
+" trabal"
+],
+"passes": true
+},
+{
+"token": 23652,
+"text": "RM",
+"certified": true,
+"margin": 0.5568069129265096,
+"gate_bound": -6707.674866974353,
+"closest": [
+117655,
+"\u6069\u65bd"
+],
+"passes": true
+},
+{
+"token": 50195,
+"text": "RN",
+"certified": true,
+"margin": 0.4551918244678403,
+"gate_bound": -5462.865134537219,
+"closest": [
+42911,
+"PickerController"
+],
+"passes": true
+},
+{
+"token": 1285,
+"text": "RO",
+"certified": true,
+"margin": 0.591508033002391,
+"gate_bound": -7137.197415351867,
+"closest": [
+572,
+" was"
+],
+"passes": true
+},
+{
+"token": 21657,
+"text": "RP",
+"certified": true,
+"margin": 0.540232931068572,
+"gate_bound": -6502.616408586501,
+"closest": [
+113666,
+"\u795e\u4ed9"
+],
+"passes": true
+},
+{
+"token": 8106,
+"text": "RR",
+"certified": true,
+"margin": 0.4529118645097015,
+"gate_bound": -5440.155076265334,
+"closest": [
+5609,
+"RA"
+],
+"passes": true
+},
+{
+"token": 11451,
+"text": "RS",
+"certified": true,
+"margin": 0.4838706049640126,
+"gate_bound": -5812.781836271285,
+"closest": [
+60234,
+"imin"
+],
+"passes": true
+},
+{
+"token": 5350,
+"text": "RT",
+"certified": true,
+"margin": 0.46603447062676917,
+"gate_bound": -5580.397976398467,
+"closest": [
+3342,
+"rt"
+],
+"passes": true
+},
+{
+"token": 36003,
+"text": "RU",
+"certified": true,
+"margin": 0.5075991004623662,
+"gate_bound": -6116.103434562682,
+"closest": [
+2275,
+"UI"
+],
+"passes": true
+},
+{
+"token": 35281,
+"text": "RV",
+"certified": true,
+"margin": 0.5300480813470245,
+"gate_bound": -6384.84985153377,
+"closest": [
+37864,
+" PV"
+],
+"passes": true
+},
+{
+"token": 56368,
+"text": "RW",
+"certified": true,
+"margin": 0.5309910873798477,
+"gate_bound": -6408.998089790343,
+"closest": [
+15306,
+"(action"
+],
+"passes": true
+},
+{
+"token": 45813,
+"text": "RX",
+"certified": true,
+"margin": 0.47849821787664426,
+"gate_bound": -5754.836527407168,
+"closest": [
+28170,
+" RX"
+],
+"passes": true
+},
+{
+"token": 11242,
+"text": "RY",
+"certified": true,
+"margin": 0.5693839434322135,
+"gate_bound": -6863.6789603829375,
+"closest": [
+43741,
+" eso"
+],
+"passes": true
+},
+{
+"token": 7778,
+"text": "SA",
+"certified": true,
+"margin": 0.5863621413238214,
+"gate_bound": -7073.846410274505,
+"closest": [
+13880,
+"SO"
+],
+"passes": true
+},
+{
+"token": 16680,
+"text": "SB",
+"certified": true,
+"margin": 0.49183925732900113,
+"gate_bound": -5934.410685837268,
+"closest": [
+127515,
+"nivers"
+],
+"passes": true
+},
+{
+"token": 3540,
+"text": "SC",
+"certified": true,
+"margin": 0.47699797270024896,
+"gate_bound": -5732.575966835021,
+"closest": [
+3667,
+"ster"
+],
+"passes": true
+},
+{
+"token": 5491,
+"text": "SD",
+"certified": true,
+"margin": 0.45585357308806235,
+"gate_bound": -5455.750416755675,
+"closest": [
+89907,
+" tarea"
+],
+"passes": true
+},
+{
+"token": 925,
+"text": "SE",
+"certified": true,
+"margin": 0.5463256696899237,
+"gate_bound": -6579.6499910354605,
+"closest": [
+69761,
+"(nt"
+],
+"passes": true
+},
+{
+"token": 28667,
+"text": "SF",
+"certified": true,
+"margin": 0.47172342865410366,
+"gate_bound": -5660.547675728797,
+"closest": [
+13880,
+"SO"
+],
+"passes": true
+},
+{
+"token": 7783,
+"text": "SG",
+"certified": true,
+"margin": 0.5433150754780747,
+"gate_bound": -6545.878644019364,
+"closest": [
+74219,
+" Bereich"
+],
+"passes": true
+},
+{
+"token": 8590,
+"text": "SH",
+"certified": true,
+"margin": 0.46718701286230396,
+"gate_bound": -5603.216680288314,
+"closest": [
+6434,
+" SH"
+],
+"passes": true
+},
+{
+"token": 13817,
+"text": "SI",
+"certified": true,
+"margin": 0.5454716213260408,
+"gate_bound": -6590.062580227851,
+"closest": [
+62907,
+".repositories"
+],
+"passes": true
+},
+{
+"token": 97489,
+"text": "SJ",
+"certified": true,
+"margin": 0.5426862373267797,
+"gate_bound": -6536.831434279679,
+"closest": [
+39022,
+" abc"
+],
+"passes": true
+},
+{
+"token": 15699,
+"text": "SK",
+"certified": true,
+"margin": 0.5159219039069053,
+"gate_bound": -6224.062726020812,
+"closest": [
+5109,
+" numbers"
+],
+"passes": true
+},
+{
+"token": 7984,
+"text": "SL",
+"certified": true,
+"margin": 0.5188096509379361,
+"gate_bound": -6240.469529271125,
+"closest": [
+27932,
+" gli"
+],
+"passes": true
+},
+{
+"token": 9501,
+"text": "SM",
+"certified": true,
+"margin": 0.512761699300316,
+"gate_bound": -6163.04124110937,
+"closest": [
+93488,
+"\u8fbe"
+],
+"passes": true
+},
+{
+"token": 18966,
+"text": "SN",
+"certified": true,
+"margin": 0.5103455309026295,
+"gate_bound": -6136.9698407649985,
+"closest": [
+2380,
+"ences"
+],
+"passes": true
+},
+{
+"token": 13880,
+"text": "SO",
+"certified": true,
+"margin": 0.5014304758881626,
+"gate_bound": -6066.797456741332,
+"closest": [
+67460,
+" pierws"
+],
+"passes": true
+},
+{
+"token": 4592,
+"text": "SP",
+"certified": true,
+"margin": 0.41851625614573856,
+"gate_bound": -5028.721892833709,
+"closest": [
+128377,
+" t\u1ef1"
+],
+"passes": true
+},
+{
+"token": 64308,
+"text": "SQ",
+"certified": true,
+"margin": 0.4980020456613655,
+"gate_bound": -5986.624742269515,
+"closest": [
+123928,
+"\ufffd"
+],
+"passes": true
+},
+{
+"token": 14557,
+"text": "SR",
+"certified": true,
+"margin": 0.49501858394784043,
+"gate_bound": -5967.411333441733,
+"closest": [
+29635,
+"\u8bbe"
+],
+"passes": true
+},
+{
+"token": 1220,
+"text": "SS",
+"certified": true,
+"margin": 0.5653307924643705,
+"gate_bound": -6808.608823537826,
+"closest": [
+19291,
+"_channels"
+],
+"passes": true
+},
+{
+"token": 784,
+"text": "ST",
+"certified": true,
+"margin": 0.49548931570847743,
+"gate_bound": -5938.8950538635245,
+"closest": [
+2448,
+"NS"
+],
+"passes": true
+},
+{
+"token": 59782,
+"text": "SU",
+"certified": true,
+"margin": 0.5240259964596145,
+"gate_bound": -6294.200599610805,
+"closest": [
+8281,
+"CO"
+],
+"passes": true
+},
+{
+"token": 17803,
+"text": "SV",
+"certified": true,
+"margin": 0.4995477345646573,
+"gate_bound": -6019.996412754058,
+"closest": [
+27670,
+"graduate"
+],
+"passes": true
+},
+{
+"token": 16844,
+"text": "SW",
+"certified": true,
+"margin": 0.47004962372858683,
+"gate_bound": -5646.265846490859,
+"closest": [
+33661,
+" kam"
+],
+"passes": true
+},
+{
+"token": 90488,
+"text": "SX",
+"certified": true,
+"margin": 0.5132050911990467,
+"gate_bound": -6166.460443556308,
+"closest": [
+95665,
+"Saga"
+],
+"passes": true
+},
+{
+"token": 18416,
+"text": "SY",
+"certified": true,
+"margin": 0.4474712681251109,
+"gate_bound": -5360.738508731126,
+"closest": [
+51745,
+" \u03c0"
+],
+"passes": true
+},
+{
+"token": 61228,
+"text": "SZ",
+"certified": true,
+"margin": 0.4688506086246953,
+"gate_bound": -5627.199827194213,
+"closest": [
+45527,
+" Census"
+],
+"passes": true
+},
+{
+"token": 15204,
+"text": "TA",
+"certified": true,
+"margin": 0.606984220958718,
+"gate_bound": -7348.22464954853,
+"closest": [
+11,
+","
+],
+"passes": true
+},
+{
+"token": 31160,
+"text": "TB",
+"certified": true,
+"margin": 0.5450709372779712,
+"gate_bound": -6568.281631793826,
+"closest": [
+107164,
+"\u7834\u4ea7"
+],
+"passes": true
+},
+{
+"token": 7749,
+"text": "TC",
+"certified": true,
+"margin": 0.5142252166444097,
+"gate_bound": -6174.890619486569,
+"closest": [
+55382,
+"DefaultCloseOperation"
+],
+"passes": true
+},
+{
+"token": 16985,
+"text": "TD",
+"certified": true,
+"margin": 0.5417265519026613,
+"gate_bound": -6557.5150928497305,
+"closest": [
+66609,
+" heuristic"
+],
+"passes": true
+},
+{
+"token": 2446,
+"text": "TE",
+"certified": true,
+"margin": 0.5616551236843175,
+"gate_bound": -6777.409331917762,
+"closest": [
+63434,
+" urlpatterns"
+],
+"passes": true
+},
+{
+"token": 10808,
+"text": "TF",
+"certified": true,
+"margin": 0.486767939808912,
+"gate_bound": -5843.121471643447,
+"closest": [
+52434,
+" dort"
+],
+"passes": true
+},
+{
+"token": 76787,
+"text": "TG",
+"certified": true,
+"margin": 0.5690030463578281,
+"gate_bound": -6852.778311550616,
+"closest": [
+30302,
+" reign"
+],
+"passes": true
+},
+{
+"token": 3617,
+"text": "TH",
+"certified": true,
+"margin": 0.49073696308852216,
+"gate_bound": -5912.849331378936,
+"closest": [
+11,
+","
+],
+"passes": true
+},
+{
+"token": 26614,
+"text": "TI",
+"certified": true,
+"margin": 0.5217698110964754,
+"gate_bound": -6284.094429790973,
+"closest": [
+2380,
+"ences"
+],
+"passes": true
+},
+{
+"token": 15778,
+"text": "TK",
+"certified": true,
+"margin": 0.5286200868107905,
+"gate_bound": -6363.8180923461905,
+"closest": [
+128259,
+" \u0644\u0627"
+],
+"passes": true
+},
+{
+"token": 13470,
+"text": "TL",
+"certified": true,
+"margin": 0.5339736574122701,
+"gate_bound": -6443.547055065631,
+"closest": [
+3016,
+" che"
+],
+"passes": true
+},
+{
+"token": 22034,
+"text": "TM",
+"certified": true,
+"margin": 0.5066661404012984,
+"gate_bound": -6108.205189228057,
+"closest": [
+11929,
+" signs"
+],
+"passes": true
+},
+{
+"token": 29171,
+"text": "TN",
+"certified": true,
+"margin": 0.5184927625979876,
+"gate_bound": -6237.179182641207,
+"closest": [
+119784,
+"\u522d"
+],
+"passes": true
+},
+{
+"token": 5207,
+"text": "TO",
+"certified": true,
+"margin": 0.544545117173174,
+"gate_bound": -6571.045082569121,
+"closest": [
+69761,
+"(nt"
+],
+"passes": true
+},
+{
+"token": 4239,
+"text": "TP",
+"certified": true,
+"margin": 0.42450300970758237,
+"gate_bound": -5076.459961891173,
+"closest": [
+46646,
+"ommen"
+],
+"passes": true
+},
+{
+"token": 2378,
+"text": "TR",
+"certified": true,
+"margin": 0.4235118790209113,
+"gate_bound": -5091.413336038589,
+"closest": [
+100379,
+"\u8aaa"
+],
+"passes": true
+},
+{
+"token": 9951,
+"text": "TS",
+"certified": true,
+"margin": 0.5386386106781624,
+"gate_bound": -6480.472952127456,
+"closest": [
+70810,
+"QS"
+],
+"passes": true
+},
+{
+"token": 14903,
+"text": "TT",
+"certified": true,
+"margin": 0.523703157971213,
+"gate_bound": -6305.005935281514,
+"closest": [
+10415,
+" homes"
+],
+"passes": true
+},
+{
+"token": 98582,
+"text": "TU",
+"certified": true,
+"margin": 0.4958659671957773,
+"gate_bound": -5984.384819507598,
+"closest": [
+8442,
+"icip"
+],
+"passes": true
+},
+{
+"token": 15653,
+"text": "TV",
+"certified": true,
+"margin": 0.5698367339777435,
+"gate_bound": -6872.070321559905,
+"closest": [
+71223,
+"plaintext"
+],
+"passes": true
+},
+{
+"token": 47069,
+"text": "TW",
+"certified": true,
+"margin": 0.5056865609561987,
+"gate_bound": -6083.000368714332,
+"closest": [
+43090,
+" IA"
+],
+"passes": true
+},
+{
+"token": 22867,
+"text": "TX",
+"certified": true,
+"margin": 0.4916030195227148,
+"gate_bound": -5918.271624892949,
+"closest": [
+26163,
+" elevation"
+],
+"passes": true
+},
+{
+"token": 22098,
+"text": "TY",
+"certified": true,
+"margin": 0.5485505817700599,
+"gate_bound": -6607.686877965926,
+"closest": [
+19544,
+" Videos"
+],
+"passes": true
+},
+{
+"token": 90426,
+"text": "TZ",
+"certified": true,
+"margin": 0.5026844225256019,
+"gate_bound": -6046.1585841178885,
+"closest": [
+123984,
+"\u0e40\u0e17"
+],
+"passes": true
+},
+{
+"token": 17782,
+"text": "UA",
+"certified": true,
+"margin": 0.5274545920519781,
+"gate_bound": -6354.318038582801,
+"closest": [
+7424,
+" records"
+],
+"passes": true
+},
+{
+"token": 4493,
+"text": "UB",
+"certified": true,
+"margin": 0.5463380057677026,
+"gate_bound": -6566.894214928149,
+"closest": [
+2275,
+"UI"
+],
+"passes": true
+},
+{
+"token": 5459,
+"text": "UC",
+"certified": true,
+"margin": 0.5286291841503115,
+"gate_bound": -6357.338468790053,
+"closest": [
+100177,
+"\u65f6\u4ee3"
+],
+"passes": true
+},
+{
+"token": 4656,
+"text": "UD",
+"certified": true,
+"margin": 0.5819638710037666,
+"gate_bound": -7033.320041894912,
+"closest": [
+47881,
+"/site"
+],
+"passes": true
+},
+{
+"token": 2230,
+"text": "UE",
+"certified": true,
+"margin": 0.49525608093449236,
+"gate_bound": -5967.209448575973,
+"closest": [
+52,
+"U"
+],
+"passes": true
+},
+{
+"token": 20538,
+"text": "UF",
+"certified": true,
+"margin": 0.4859031919780726,
+"gate_bound": -5849.398854017257,
+"closest": [
+136569,
+"\u0e40\u0e01\u0e32"
+],
+"passes": true
+},
+{
+"token": 2941,
+"text": "UG",
+"certified": true,
+"margin": 0.5650993419741664,
+"gate_bound": -6831.869451880454,
+"closest": [
+27938,
+" mn"
+],
+"passes": true
+},
+{
+"token": 2275,
+"text": "UI",
+"certified": true,
+"margin": 0.5148999677810036,
+"gate_bound": -6202.148022651671,
+"closest": [
+4278,
+" works"
+],
+"passes": true
+},
+{
+"token": 24537,
+"text": "UK",
+"certified": true,
+"margin": 0.49606832222691566,
+"gate_bound": -5971.439060211181,
+"closest": [
+8807,
+" thr"
+],
+"passes": true
+},
+{
+"token": 1094,
+"text": "UL",
+"certified": true,
+"margin": 0.5250072478277198,
+"gate_bound": -6318.498370170592,
+"closest": [
+72226,
+"VERS"
+],
+"passes": true
+},
+{
+"token": 2794,
+"text": "UM",
+"certified": true,
+"margin": 0.4998425435295447,
+"gate_bound": -6016.064545065164,
+"closest": [
+24537,
+"UK"
+],
+"passes": true
+},
+{
+"token": 1861,
+"text": "UN",
+"certified": true,
+"margin": 0.49864302592243676,
+"gate_bound": -5983.867568731307,
+"closest": [
+134848,
+" \u0627\u0644\u0642\u0637"
+],
+"passes": true
+},
+{
+"token": 3124,
+"text": "UP",
+"certified": true,
+"margin": 0.498122516008458,
+"gate_bound": -6006.596713244914,
+"closest": [
+3140,
+"CL"
+],
+"passes": true
+},
+{
+"token": 1511,
+"text": "UR",
+"certified": true,
+"margin": 0.5334650545591301,
+"gate_bound": -6429.019034981727,
+"closest": [
+54515,
+"Ur"
+],
+"passes": true
+},
+{
+"token": 2034,
+"text": "US",
+"certified": true,
+"margin": 0.5474111671524101,
+"gate_bound": -6598.673954963683,
+"closest": [
+13526,
+" ya"
+],
+"passes": true
+},
+{
+"token": 1381,
+"text": "UT",
+"certified": true,
+"margin": 0.5619004077546571,
+"gate_bound": -6771.346834778785,
+"closest": [
+4656,
+"UD"
+],
+"passes": true
+},
+{
+"token": 86564,
+"text": "UU",
+"certified": true,
+"margin": 0.5398301538973719,
+"gate_bound": -6521.7965326309195,
+"closest": [
+134875,
+"\u0432\u043e\u043b\u044c"
+],
+"passes": true
+},
+{
+"token": 22246,
+"text": "UV",
+"certified": true,
+"margin": 0.5354338063846141,
+"gate_bound": -6440.635007500648,
+"closest": [
+55520,
+" Weber"
+],
+"passes": true
+},
+{
+"token": 13401,
+"text": "UX",
+"certified": true,
+"margin": 0.5846641333133222,
+"gate_bound": -7055.000834345817,
+"closest": [
+9296,
+"Host"
+],
+"passes": true
+},
+{
+"token": 31301,
+"text": "UY",
+"certified": true,
+"margin": 0.5990305230750824,
+"gate_bound": -7236.237894535064,
+"closest": [
+30059,
+" oss"
+],
+"passes": true
+},
+{
+"token": 12820,
+"text": "VA",
+"certified": true,
+"margin": 0.5112801627200002,
+"gate_bound": -6132.593637496232,
+"closest": [
+98414,
+"-lat"
+],
+"passes": true
+},
+{
+"token": 36874,
+"text": "VB",
+"certified": true,
+"margin": 0.4698839355890185,
+"gate_bound": -5654.274240374564,
+"closest": [
+10610,
+"UCT"
+],
+"passes": true
+},
+{
+"token": 11287,
+"text": "VC",
+"certified": true,
+"margin": 0.5575652466406856,
+"gate_bound": -6707.43629336357,
+"closest": [
+10692,
+"oor"
+],
+"passes": true
+},
+{
+"token": 12474,
+"text": "VD",
+"certified": true,
+"margin": 0.5832991767512496,
+"gate_bound": -7033.5467830598345,
+"closest": [
+51336,
+" CHtml"
+],
+"passes": true
+},
+{
+"token": 4491,
+"text": "VE",
+"certified": true,
+"margin": 0.44503390721555935,
+"gate_bound": -5336.348829746245,
+"closest": [
+4278,
+" works"
+],
+"passes": true
+},
+{
+"token": 49063,
+"text": "VF",
+"certified": true,
+"margin": 0.5064087180989667,
+"gate_bound": -6084.653804183005,
+"closest": [
+76158,
+" approving"
+],
+"passes": true
+},
+{
+"token": 46641,
+"text": "VG",
+"certified": true,
+"margin": 0.5018041686356349,
+"gate_bound": -6027.678780794143,
+"closest": [
+6434,
+" SH"
+],
+"passes": true
+},
+{
+"token": 25308,
+"text": "VI",
+"certified": true,
+"margin": 0.5706359700971492,
+"gate_bound": -6870.243872523307,
+"closest": [
+575,
+" u"
+],
+"passes": true
+},
+{
+"token": 52780,
+"text": "VK",
+"certified": true,
+"margin": 0.5020606372766315,
+"gate_bound": -6043.172459455206,
+"closest": [
+53725,
+"DG"
+],
+"passes": true
+},
+{
+"token": 30698,
+"text": "VL",
+"certified": true,
+"margin": 0.4385542666504414,
+"gate_bound": -5270.191877841949,
+"closest": [
+121901,
+"\u956b"
+],
+"passes": true
+},
+{
+"token": 11187,
+"text": "VM",
+"certified": true,
+"margin": 0.5139169487250811,
+"gate_bound": -6180.234186172484,
+"closest": [
+74896,
+" successors"
+],
+"passes": true
+},
+{
+"token": 71961,
+"text": "VN",
+"certified": true,
+"margin": 0.5550254435288354,
+"gate_bound": -6676.577248573302,
+"closest": [
+28668,
+"CN"
+],
+"passes": true
+},
+{
+"token": 11169,
+"text": "VO",
+"certified": true,
+"margin": 0.5633532610851504,
+"gate_bound": -6798.463554620742,
+"closest": [
+46761,
+"OH"
+],
+"passes": true
+},
+{
+"token": 13378,
+"text": "VP",
+"certified": true,
+"margin": 0.5673766522568612,
+"gate_bound": -6842.222172975539,
+"closest": [
+301,
+"el"
+],
+"passes": true
+},
+{
+"token": 18800,
+"text": "VR",
+"certified": true,
+"margin": 0.4841321886557385,
+"gate_bound": -5823.134412527083,
+"closest": [
+9882,
+" rom"
+],
+"passes": true
+},
+{
+"token": 26050,
+"text": "VS",
+"certified": true,
+"margin": 0.4966255983048807,
+"gate_bound": -5980.774211049079,
+"closest": [
+318,
+"im"
+],
+"passes": true
+},
+{
+"token": 20457,
+"text": "VT",
+"certified": true,
+"margin": 0.4963352609908933,
+"gate_bound": -5988.897798359393,
+"closest": [
+5781,
+"MP"
+],
+"passes": true
+},
+{
+"token": 67707,
+"text": "VV",
+"certified": true,
+"margin": 0.5916989076191921,
+"gate_bound": -7168.387154579162,
+"closest": [
+30198,
+" Vel"
+],
+"passes": true
+},
+{
+"token": 26388,
+"text": "WA",
+"certified": true,
+"margin": 0.46585501533155976,
+"gate_bound": -5581.868459165095,
+"closest": [
+5609,
+"RA"
+],
+"passes": true
+},
+{
+"token": 52868,
+"text": "WB",
+"certified": true,
+"margin": 0.41420140751089807,
+"gate_bound": -4955.13144814968,
+"closest": [
+14434,
+"dirname"
+],
+"passes": true
+},
+{
+"token": 25459,
+"text": "WC",
+"certified": true,
+"margin": 0.5378831939698793,
+"gate_bound": -6481.4750698022535,
+"closest": [
+6599,
+"*("
+],
+"passes": true
+},
+{
+"token": 17563,
+"text": "WD",
+"certified": true,
+"margin": 0.5175608007346989,
+"gate_bound": -6219.430355310439,
+"closest": [
+58781,
+"DDL"
+],
+"passes": true
+},
+{
+"token": 12457,
+"text": "WE",
+"certified": true,
+"margin": 0.5089540239610758,
+"gate_bound": -6118.329116821288,
+"closest": [
+100238,
+"\u72af"
+],
+"passes": true
+},
+{
+"token": 32131,
+"text": "WF",
+"certified": true,
+"margin": 0.5878663895839205,
+"gate_bound": -7084.587846279143,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+},
+{
+"token": 84916,
+"text": "WG",
+"certified": true,
+"margin": 0.5277479987525017,
+"gate_bound": -6362.5087626576415,
+"closest": [
+76787,
+"TG"
+],
+"passes": true
+},
+{
+"token": 19890,
+"text": "WH",
+"certified": true,
+"margin": 0.5236150715471506,
+"gate_bound": -6317.063374876975,
+"closest": [
+910,
+" Ch"
+],
+"passes": true
+},
+{
+"token": 60195,
+"text": "WI",
+"certified": true,
+"margin": 0.5184756626328658,
+"gate_bound": -6248.861793637275,
+"closest": [
+12457,
+"WE"
+],
+"passes": true
+},
+{
+"token": 68316,
+"text": "WK",
+"certified": true,
+"margin": 0.49842398547402783,
+"gate_bound": -6003.144596815108,
+"closest": [
+5227,
+" Har"
+],
+"passes": true
+},
+{
+"token": 61139,
+"text": "WL",
+"certified": true,
+"margin": 0.5400582542610556,
+"gate_bound": -6504.607311964034,
+"closest": [
+65376,
+"WX"
+],
+"passes": true
+},
+{
+"token": 15210,
+"text": "WM",
+"certified": true,
+"margin": 0.5080912090287437,
+"gate_bound": -6120.06110882759,
+"closest": [
+39391,
+" Blo"
+],
+"passes": true
+},
+{
+"token": 36919,
+"text": "WN",
+"certified": true,
+"margin": 0.4796111440366239,
+"gate_bound": -5761.4300067424765,
+"closest": [
+101465,
+"\u6d66"
+],
+"passes": true
+},
+{
+"token": 22681,
+"text": "WO",
+"certified": true,
+"margin": 0.5908299097697224,
+"gate_bound": -7127.428218841552,
+"closest": [
+3822,
+" University"
+],
+"passes": true
+},
+{
+"token": 25674,
+"text": "WP",
+"certified": true,
+"margin": 0.4668947218957094,
+"gate_bound": -5615.505421400069,
+"closest": [
+4138,
+"_ch"
+],
+"passes": true
+},
+{
+"token": 17925,
+"text": "WR",
+"certified": true,
+"margin": 0.46702975861364326,
+"gate_bound": -5606.366512417792,
+"closest": [
+99417,
+"\u536b"
+],
+"passes": true
+},
+{
+"token": 7433,
+"text": "WS",
+"certified": true,
+"margin": 0.42305664742552357,
+"gate_bound": -5066.421722292899,
+"closest": [
+9949,
+"NC"
+],
+"passes": true
+},
+{
+"token": 18454,
+"text": "WT",
+"certified": true,
+"margin": 0.5369549575773856,
+"gate_bound": -6456.712204456328,
+"closest": [
+19870,
+" Howard"
+],
+"passes": true
+},
+{
+"token": 18985,
+"text": "WW",
+"certified": true,
+"margin": 0.5611014805758768,
+"gate_bound": -6761.940424203872,
+"closest": [
+11892,
+"high"
+],
+"passes": true
+},
+{
+"token": 65376,
+"text": "WX",
+"certified": true,
+"margin": 0.5863883101145636,
+"gate_bound": -7070.814413756131,
+"closest": [
+48409,
+" ASP"
+],
+"passes": true
+},
+{
+"token": 59450,
+"text": "XA",
+"certified": true,
+"margin": 0.5986253417757441,
+"gate_bound": -7223.362388551234,
+"closest": [
+126173,
+"\u05e8\u05db\u05d9\u05dd"
+],
+"passes": true
+},
+{
+"token": 59272,
+"text": "XB",
+"certified": true,
+"margin": 0.5690407258057861,
+"gate_bound": -6862.345231115817,
+"closest": [
+101670,
+"\u83e9"
+],
+"passes": true
+},
+{
+"token": 37946,
+"text": "XC",
+"certified": true,
+"margin": 0.5581122874064711,
+"gate_bound": -6719.723828315734,
+"closest": [
+81396,
+"\\uB"
+],
+"passes": true
+},
+{
+"token": 67677,
+"text": "XD",
+"certified": true,
+"margin": 0.5600713700299236,
+"gate_bound": -6759.9502331614485,
+"closest": [
+89779,
+"roscope"
+],
+"passes": true
+},
+{
+"token": 68773,
+"text": "XE",
+"certified": true,
+"margin": 0.5168173004561113,
+"gate_bound": -6203.30264031887,
+"closest": [
+77114,
+" ripping"
+],
+"passes": true
+},
+{
+"token": 66138,
+"text": "XF",
+"certified": true,
+"margin": 0.5144809564195015,
+"gate_bound": -6208.9262503385535,
+"closest": [
+59272,
+"XB"
+],
+"passes": true
+},
+{
+"token": 83114,
+"text": "XI",
+"certified": true,
+"margin": 0.5503663954767498,
+"gate_bound": -6649.314987599849,
+"closest": [
+94000,
+"Interop"
+],
+"passes": true
+},
+{
+"token": 36530,
+"text": "XL",
+"certified": true,
+"margin": 0.553673931582671,
+"gate_bound": -6689.0756779909125,
+"closest": [
+138637,
+"\u05e0\u05db"
+],
+"passes": true
+},
+{
+"token": 52337,
+"text": "XM",
+"certified": true,
+"margin": 0.46780647847625023,
+"gate_bound": -5617.292170643806,
+"closest": [
+80920,
+" webs"
+],
+"passes": true
+},
+{
+"token": 27375,
+"text": "XP",
+"certified": true,
+"margin": 0.5144895787160942,
+"gate_bound": -6185.205153629183,
+"closest": [
+47623,
+" Santos"
+],
+"passes": true
+},
+{
+"token": 52821,
+"text": "XR",
+"certified": true,
+"margin": 0.6120430596594112,
+"gate_bound": -7403.30460718274,
+"closest": [
+60532,
+"_Impl"
+],
+"passes": true
+},
+{
+"token": 49498,
+"text": "XS",
+"certified": true,
+"margin": 0.49619372742766377,
+"gate_bound": -5962.653955742716,
+"closest": [
+28110,
+" Dal"
+],
+"passes": true
+},
+{
+"token": 9036,
+"text": "XT",
+"certified": true,
+"margin": 0.5991692656505202,
+"gate_bound": -7225.492053091525,
+"closest": [
+115427,
+"\u53d6\u8bc1"
+],
+"passes": true
+},
+{
+"token": 6148,
+"text": "XX",
+"certified": true,
+"margin": 0.5679768470858011,
+"gate_bound": -6832.414266824721,
+"closest": [
+17686,
+" \u043f\u043e"
+],
+"passes": true
+},
+{
+"token": 16356,
+"text": "XY",
+"certified": true,
+"margin": 0.4702405199955413,
+"gate_bound": -5638.588886737823,
+"closest": [
+794,
+" St"
+],
+"passes": true
+},
+{
+"token": 86482,
+"text": "YA",
+"certified": true,
+"margin": 0.5395073256452378,
+"gate_bound": -6493.474565267562,
+"closest": [
+60724,
+" vibrator"
+],
+"passes": true
+},
+{
+"token": 92844,
+"text": "YC",
+"certified": true,
+"margin": 0.5641197938172097,
+"gate_bound": -6833.872890472411,
+"closest": [
+100624,
+"\u90a3\u4e48"
+],
+"passes": true
+},
+{
+"token": 59644,
+"text": "YE",
+"certified": true,
+"margin": 0.5580399815004661,
+"gate_bound": -6724.469391584395,
+"closest": [
+3257,
+"EX"
+],
+"passes": true
+},
+{
+"token": 53754,
+"text": "YG",
+"certified": true,
+"margin": 0.5920210441500608,
+"gate_bound": -7118.189575135707,
+"closest": [
+24581,
+".dataset"
+],
+"passes": true
+},
+{
+"token": 55970,
+"text": "YL",
+"certified": true,
+"margin": 0.5563739823346612,
+"gate_bound": -6709.523282527923,
+"closest": [
+11752,
+" responsibility"
+],
+"passes": true
+},
+{
+"token": 63787,
+"text": "YM",
+"certified": true,
+"margin": 0.5485641119254099,
+"gate_bound": -6619.0985798835745,
+"closest": [
+78345,
+"YT"
+],
+"passes": true
+},
+{
+"token": 24273,
+"text": "YN",
+"certified": true,
+"margin": 0.5511324606717909,
+"gate_bound": -6651.842079401015,
+"closest": [
+6665,
+"_U"
+],
+"passes": true
+},
+{
+"token": 56644,
+"text": "YO",
+"certified": true,
+"margin": 0.5538824150025957,
+"gate_bound": -6682.19199836254,
+"closest": [
+37121,
+"andel"
+],
+"passes": true
+},
+{
+"token": 9954,
+"text": "YP",
+"certified": true,
+"margin": 0.5569835607506087,
+"gate_bound": -6719.259998351335,
+"closest": [
+123496,
+"\u6f4f"
+],
+"passes": true
+},
+{
+"token": 9394,
+"text": "YS",
+"certified": true,
+"margin": 0.5566452919203249,
+"gate_bound": -6711.883395463227,
+"closest": [
+95909,
+"Apollo"
+],
+"passes": true
+},
+{
+"token": 78345,
+"text": "YT",
+"certified": true,
+"margin": 0.5966481719717474,
+"gate_bound": -7196.117344528436,
+"closest": [
+47823,
+" Iz"
+],
+"passes": true
+},
+{
+"token": 98117,
+"text": "YW",
+"certified": true,
+"margin": 0.5396830799302332,
+"gate_bound": -6513.474902391433,
+"closest": [
+120989,
+"\u50a7"
+],
+"passes": true
+},
+{
+"token": 10060,
+"text": "YY",
+"certified": true,
+"margin": 0.3361472094714767,
+"gate_bound": -4014.216007113456,
+"closest": [
+7604,
+"ady"
+],
+"passes": true
+},
+{
+"token": 40209,
+"text": "YZ",
+"certified": true,
+"margin": 0.49498553085926117,
+"gate_bound": -5960.105473399161,
+"closest": [
+3851,
+"Title"
+],
+"passes": true
+},
+{
+"token": 52336,
+"text": "ZA",
+"certified": true,
+"margin": 0.5255430608777489,
+"gate_bound": -6350.894854500889,
+"closest": [
+52015,
+"trag"
+],
+"passes": true
+},
+{
+"token": 52867,
+"text": "ZE",
+"certified": true,
+"margin": 0.5089457616305203,
+"gate_bound": -6099.301293760537,
+"closest": [
+3008,
+" OF"
+],
+"passes": true
+},
+{
+"token": 90814,
+"text": "ZF",
+"certified": true,
+"margin": 0.5449871821001512,
+"gate_bound": -6556.778713941573,
+"closest": [
+2982,
+"do"
+],
+"passes": true
+},
+{
+"token": 95911,
+"text": "ZH",
+"certified": true,
+"margin": 0.5508789394406585,
+"gate_bound": -6649.773461341857,
+"closest": [
+4434,
+" TH"
+],
+"passes": true
+},
+{
+"token": 44847,
+"text": "ZN",
+"certified": true,
+"margin": 0.5011127100254577,
+"gate_bound": -6030.737845301627,
+"closest": [
+69967,
+" STACK"
+],
+"passes": true
+},
+{
+"token": 78308,
+"text": "ZO",
+"certified": true,
+"margin": 0.5810794614418341,
+"gate_bound": -7010.633818745612,
+"closest": [
+19056,
+" seeds"
+],
+"passes": true
+},
+{
+"token": 72830,
+"text": "ZR",
+"certified": true,
+"margin": 0.5384118374905936,
+"gate_bound": -6496.316391825675,
+"closest": [
+79132,
+" krb"
+],
+"passes": true
+},
+{
+"token": 81756,
+"text": "ZW",
+"certified": true,
+"margin": 0.5791694045909258,
+"gate_bound": -6981.738818407058,
+"closest": [
+13711,
+" Module"
+],
+"passes": true
+},
+{
+"token": 80723,
+"text": "ZX",
+"certified": true,
+"margin": 0.5560876769137969,
+"gate_bound": -6693.875087499618,
+"closest": [
+34775,
+" \u0441\u043b"
+],
+"passes": true
+},
+{
+"token": 80501,
+"text": "ZY",
+"certified": true,
+"margin": 0.4711044284486977,
+"gate_bound": -5671.531066417693,
+"closest": [
+52266,
+".baseUrl"
+],
+"passes": true
+},
+{
+"token": 33536,
+"text": "ZZ",
+"certified": true,
+"margin": 0.49930480849643755,
+"gate_bound": -6015.539983391761,
+"closest": [
+1150,
+"DE"
+],
+"passes": true
+}
+]
+}

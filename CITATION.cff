@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this folder, please cite the paper."
+title: "skills-with-proof"
+type: software
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25834537"
+    description: "The data record: the full proofs archive and the experiment archive"
+preferred-citation:
+  type: article
+  title: "A language model that adds skills to its own weights, with proof that nothing else changes"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  doi: "10.5281/zenodo.25834541"
+  url: "https://doi.org/10.5281/zenodo.25834541"
+  year: 2026

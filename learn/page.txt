@@ -1,0 +1,28 @@
+Write a small Python program for the task below. It must define exactly these two functions:
+
+def answer(x): x is one input as a string; return the answer as a string
+def example(r): r is a random.Random object; return one random input as a string
+
+example(r) shows which inputs can occur. Over many calls it must be able to return every input that the task allows: every length, and at every place every character that can stand there. It must never return an input that the task does not allow. Where the task leaves the range of a number open, take the values that people would really write, for example years from 1900 to 2099.
+answer(x) is only asked for such inputs, so it need not test whether x has the right form, but it must give an allowed answer for every one of them.
+Allowed answers: 0 1 2 3 4 5 6 7 8 9 X yes no even odd, one small letter, or I II III IV V VI IX.
+Imports from the standard library are allowed. No input or output.
+
+Example 1. Task: the number of vowels (a, e, i, o, u) in a word of 8 small letters.
+```python
+def answer(x):
+    return str(sum(c in "aeiou" for c in x))
+
+def example(r):
+    return "".join(r.choice("abcdefghijklmnopqrstuvwxyz") for _ in range(8))
+```
+
+Example 2. Task: is the sum of two whole numbers from 0 to 120 even or odd? Input: the two numbers with a colon between them, without zeros in front.
+```python
+def answer(x):
+    a, b = x.split(":")
+    return "even" if (int(a) + int(b)) % 2 == 0 else "odd"
+
+def example(r):
+    return "%d:%d" % (r.randint(0, 120), r.randint(0, 120))
+```

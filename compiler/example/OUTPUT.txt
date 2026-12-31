@@ -1,0 +1,27 @@
+Run on 2026-12-31, Python 3.14.4, numpy 2.6.0, sympy 1.14.0; every command from compiler/.
+
+$ python3 -I -B frontend/check_program.py frontend/examples/vowels.py
+vowels.py: W = 9, form A, S = 10, states per boundary [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; inputs 1000 (wrong 0); structured 20100 (wrong 0); malformed 1000 (wrong 0); examples 3 (wrong 0)
+OK
+(exit code 0)
+
+$ python3 -I -B frontend/frontend.py frontend/examples/vowels.py --out example/vowels_tables.py
+tables written to vowels_tables.py: form A, W = 9, S = 10, states per boundary [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] (before merging [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+(exit code 0)
+
+$ ( cat example/vowels_tables.py; printf "NAME = 'vowels'\nLETTER = 'VO'\n" ) > example/progs/vowels.py
+(exit code 0)
+
+$ LINK_COMPILER=compiler_4b python3 -B linking/run_link.py build library_4b/qwen3_4b_v2 linking/library_4b/reading_4b.json linking/library_4b/read_block_4b.json example/progs example/file vowels layer0_lib=linking/library_4b
+file VO: 6 layers; units per gate layer [25, 110, 10, 3, 9]; build 0.1s
+block check: L0 pass, L1 pass, L2 pass, L3 pass, L4 pass, L5 pass
+(exit code 0)
+
+$ sha256sum example/file/blocks/*.json
+9dd77bebc1db3308d4b8948c9cae31a99ef210db5729ef6e11eeb9609adfb12f  example/file/blocks/layer_00.json
+0054625ec0edef2b04a9e21c0e014dd8051a621142991efadbb6728a0645f523  example/file/blocks/layer_01.json
+a4653ef62c758b90ba51a8fe1299a666d17fba14f7666dd6b2f3e73ddbcfd8da  example/file/blocks/layer_02.json
+6d91ee40ff15c5baab211ed55bda2775f9d6db5445c38e498642cadaccca9857  example/file/blocks/layer_03.json
+c3e205f97a5a6f1ae95e0bd02b3be4d705f9d60317fb91fb75b7d7146491e37e  example/file/blocks/layer_04.json
+4e4c7e0eb5c70178cacbc9d8b6c8a143fb39cd3242762398c2ba1a3b1dd839e3  example/file/blocks/layer_05.json
+a22333d2da3dfd90e0fb6821bae568027329a27ca4cd25cf79f9eeea0f8185c4  example/file/blocks/marker_row.json

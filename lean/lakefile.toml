@@ -1,0 +1,47 @@
+name = "vc"
+moreLeanArgs = ["-DmaxHeartbeats=400000"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "c55e6e786f49471c72fbddbec5415808896aec1e"
+
+[[lean_lib]]
+name = "VC"
+srcDir = "src"
+globs = ["VC.+"]
+
+[[lean_lib]]
+name = "Cert"
+srcDir = "src"
+globs = ["Cert.+"]
+
+[[lean_lib]]
+name = "NetSem"
+srcDir = "src"
+globs = ["NetSem.+"]
+
+[[lean_lib]]
+name = "NetSem2"
+srcDir = "src"
+globs = ["NetSem2.+"]
+
+[[lean_lib]]
+name = "M3"
+srcDir = "src"
+globs = ["M3.+"]
+
+[[lean_lib]]
+name = "M6att"
+srcDir = "src"
+globs = ["M6att.+"]
+
+[[lean_lib]]
+name = "R1"
+srcDir = "src"
+globs = ["R1.+"]
+
+[[lean_lib]]
+name = "Models"
+srcDir = "src"
+globs = ["Models.+"]

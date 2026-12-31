@@ -1,0 +1,2672 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "width": 2560,
+ "marker": 151669,
+ "separator_rule": "certified_margin = min over ordinary rows t != token of lower(sigma . h_token) - upper(sigma . h_t), with one bf16 ulp per entry of every stored row and the float32 accumulation error (lin_fp32); a threshold at the middle separates the token from every other row with half this margin on each side",
+ "classes": {
+  "digit_0": {
+   "text": "0",
+   "ids": [
+    15
+   ],
+   "separator": {
+    "certified_margin": 639.543642227273,
+    "margin_estimate": 677.1396899389665,
+    "closest_row": [
+     16,
+     "1"
+    ],
+    "nearest": [
+     [
+      16,
+      "1",
+      1877.03
+     ],
+     [
+      17,
+      "2",
+      1831.71
+     ],
+     [
+      20,
+      "5",
+      1767.52
+     ]
+    ],
+    "vector": "stored normalised row of token 15"
+   }
+  },
+  "digit_1": {
+   "text": "1",
+   "ids": [
+    16
+   ],
+   "separator": {
+    "certified_margin": 470.70789148997665,
+    "margin_estimate": 509.1157242761983,
+    "closest_row": [
+     17,
+     "2"
+    ],
+    "nearest": [
+     [
+      17,
+      "2",
+      2046.48
+     ],
+     [
+      18,
+      "3",
+      1926.24
+     ],
+     [
+      15,
+      "0",
+      1877.03
+     ]
+    ],
+    "vector": "stored normalised row of token 16"
+   }
+  },
+  "digit_2": {
+   "text": "2",
+   "ids": [
+    17
+   ],
+   "separator": {
+    "certified_margin": 468.8013496622416,
+    "margin_estimate": 507.1935790970929,
+    "closest_row": [
+     16,
+     "1"
+    ],
+    "nearest": [
+     [
+      16,
+      "1",
+      2046.48
+     ],
+     [
+      18,
+      "3",
+      1986.39
+     ],
+     [
+      19,
+      "4",
+      1901.92
+     ]
+    ],
+    "vector": "stored normalised row of token 17"
+   }
+  },
+  "digit_3": {
+   "text": "3",
+   "ids": [
+    18
+   ],
+   "separator": {
+    "certified_margin": 529.2245014643379,
+    "margin_estimate": 567.3737528562201,
+    "closest_row": [
+     17,
+     "2"
+    ],
+    "nearest": [
+     [
+      17,
+      "2",
+      1986.39
+     ],
+     [
+      19,
+      "4",
+      1967.73
+     ],
+     [
+      16,
+      "1",
+      1926.24
+     ]
+    ],
+    "vector": "stored normalised row of token 18"
+   }
+  },
+  "digit_4": {
+   "text": "4",
+   "ids": [
+    19
+   ],
+   "separator": {
+    "certified_margin": 545.3472225188907,
+    "margin_estimate": 583.3963240359444,
+    "closest_row": [
+     20,
+     "5"
+    ],
+    "nearest": [
+     [
+      20,
+      "5",
+      1970.14
+     ],
+     [
+      18,
+      "3",
+      1967.73
+     ],
+     [
+      17,
+      "2",
+      1901.92
+     ]
+    ],
+    "vector": "stored normalised row of token 19"
+   }
+  },
+  "digit_5": {
+   "text": "5",
+   "ids": [
+    20
+   ],
+   "separator": {
+    "certified_margin": 545.8208438399975,
+    "margin_estimate": 583.8738215268695,
+    "closest_row": [
+     19,
+     "4"
+    ],
+    "nearest": [
+     [
+      19,
+      "4",
+      1970.14
+     ],
+     [
+      21,
+      "6",
+      1929.72
+     ],
+     [
+      18,
+      "3",
+      1899.75
+     ]
+    ],
+    "vector": "stored normalised row of token 20"
+   }
+  },
+  "digit_6": {
+   "text": "6",
+   "ids": [
+    21
+   ],
+   "separator": {
+    "certified_margin": 577.0251082631426,
+    "margin_estimate": 615.0024335306043,
+    "closest_row": [
+     22,
+     "7"
+    ],
+    "nearest": [
+     [
+      22,
+      "7",
+      1939.02
+     ],
+     [
+      20,
+      "5",
+      1929.72
+     ],
+     [
+      19,
+      "4",
+      1889.14
+     ]
+    ],
+    "vector": "stored normalised row of token 21"
+   }
+  },
+  "digit_7": {
+   "text": "7",
+   "ids": [
+    22
+   ],
+   "separator": {
+    "certified_margin": 576.5548149056863,
+    "margin_estimate": 614.5282912397561,
+    "closest_row": [
+     21,
+     "6"
+    ],
+    "nearest": [
+     [
+      21,
+      "6",
+      1939.02
+     ],
+     [
+      23,
+      "8",
+      1911.92
+     ],
+     [
+      20,
+      "5",
+      1870.79
+     ]
+    ],
+    "vector": "stored normalised row of token 22"
+   }
+  },
+  "digit_8": {
+   "text": "8",
+   "ids": [
+    23
+   ],
+   "separator": {
+    "certified_margin": 581.8873105786461,
+    "margin_estimate": 619.6919074603356,
+    "closest_row": [
+     24,
+     "9"
+    ],
+    "nearest": [
+     [
+      24,
+      "9",
+      1934.36
+     ],
+     [
+      22,
+      "7",
+      1911.92
+     ],
+     [
+      21,
+      "6",
+      1866.59
+     ]
+    ],
+    "vector": "stored normalised row of token 23"
+   }
+  },
+  "digit_9": {
+   "text": "9",
+   "ids": [
+    24
+   ],
+   "separator": {
+    "certified_margin": 581.6297850394999,
+    "margin_estimate": 619.432274303399,
+    "closest_row": [
+     23,
+     "8"
+    ],
+    "nearest": [
+     [
+      23,
+      "8",
+      1934.36
+     ],
+     [
+      22,
+      "7",
+      1861.81
+     ],
+     [
+      21,
+      "6",
+      1802.52
+     ]
+    ],
+    "vector": "stored normalised row of token 24"
+   }
+  },
+  "letter_A": {
+   "text": "A",
+   "ids": [
+    32
+   ],
+   "separator": {
+    "certified_margin": 827.9845378025461,
+    "margin_estimate": 865.0981496695458,
+    "closest_row": [
+     362,
+     "ĠA"
+    ],
+    "nearest": [
+     [
+      362,
+      "ĠA",
+      1688.77
+     ],
+     [
+      33,
+      "B",
+      1103.65
+     ],
+     [
+      34,
+      "C",
+      1081.5
+     ]
+    ],
+    "vector": "stored normalised row of token 32"
+   }
+  },
+  "letter_B": {
+   "text": "B",
+   "ids": [
+    33
+   ],
+   "separator": {
+    "certified_margin": 850.7412636161853,
+    "margin_estimate": 887.9542380509665,
+    "closest_row": [
+     425,
+     "ĠB"
+    ],
+    "nearest": [
+     [
+      425,
+      "ĠB",
+      1665.62
+     ],
+     [
+      1668,
+      "_B",
+      1155.36
+     ],
+     [
+      34,
+      "C",
+      1119.63
+     ]
+    ],
+    "vector": "stored normalised row of token 33"
+   }
+  },
+  "letter_C": {
+   "text": "C",
+   "ids": [
+    34
+   ],
+   "separator": {
+    "certified_margin": 802.296676771615,
+    "margin_estimate": 839.579458885728,
+    "closest_row": [
+     356,
+     "ĠC"
+    ],
+    "nearest": [
+     [
+      356,
+      "ĠC",
+      1714.82
+     ],
+     [
+      33,
+      "B",
+      1119.63
+     ],
+     [
+      920,
+      "_C",
+      1111.41
+     ]
+    ],
+    "vector": "stored normalised row of token 34"
+   }
+  },
+  "letter_D": {
+   "text": "D",
+   "ids": [
+    35
+   ],
+   "separator": {
+    "certified_margin": 843.5831845372986,
+    "margin_estimate": 880.6877317662829,
+    "closest_row": [
+     422,
+     "ĠD"
+    ],
+    "nearest": [
+     [
+      422,
+      "ĠD",
+      1673.94
+     ],
+     [
+      814,
+      "_d",
+      1130.66
+     ],
+     [
+      1557,
+      "_D",
+      1121.94
+     ]
+    ],
+    "vector": "stored normalised row of token 35"
+   }
+  },
+  "letter_E": {
+   "text": "E",
+   "ids": [
+    36
+   ],
+   "separator": {
+    "certified_margin": 826.3890811450901,
+    "margin_estimate": 863.5390755843109,
+    "closest_row": [
+     468,
+     "ĠE"
+    ],
+    "nearest": [
+     [
+      468,
+      "ĠE",
+      1690.87
+     ],
+     [
+      5142,
+      ".E",
+      1099.85
+     ],
+     [
+      2089,
+      "_E",
+      1088.07
+     ]
+    ],
+    "vector": "stored normalised row of token 36"
+   }
+  },
+  "letter_F": {
+   "text": "F",
+   "ids": [
+    37
+   ],
+   "separator": {
+    "certified_margin": 886.4229041363451,
+    "margin_estimate": 923.1763200453133,
+    "closest_row": [
+     434,
+     "ĠF"
+    ],
+    "nearest": [
+     [
+      434,
+      "ĠF",
+      1630.94
+     ],
+     [
+      761,
+      "_f",
+      1163.42
+     ],
+     [
+      1400,
+      "_F",
+      1043.07
+     ]
+    ],
+    "vector": "stored normalised row of token 37"
+   }
+  },
+  "letter_G": {
+   "text": "G",
+   "ids": [
+    38
+   ],
+   "separator": {
+    "certified_margin": 674.791194256585,
+    "margin_estimate": 712.3632765180455,
+    "closest_row": [
+     479,
+     "ĠG"
+    ],
+    "nearest": [
+     [
+      479,
+      "ĠG",
+      1841.75
+     ],
+     [
+      2646,
+      "_G",
+      1200.88
+     ],
+     [
+      1224,
+      ".G",
+      1198.87
+     ]
+    ],
+    "vector": "stored normalised row of token 38"
+   }
+  },
+  "letter_H": {
+   "text": "H",
+   "ids": [
+    39
+   ],
+   "separator": {
+    "certified_margin": 824.0567675888185,
+    "margin_estimate": 861.1184499587107,
+    "closest_row": [
+     472,
+     "ĠH"
+    ],
+    "nearest": [
+     [
+      472,
+      "ĠH",
+      1693.16
+     ],
+     [
+      1523,
+      "_h",
+      1093.99
+     ],
+     [
+      2039,
+      "_H",
+      1084.69
+     ]
+    ],
+    "vector": "stored normalised row of token 39"
+   }
+  },
+  "letter_I": {
+   "text": "I",
+   "ids": [
+    40
+   ],
+   "separator": {
+    "certified_margin": 886.5717575333601,
+    "margin_estimate": 923.6390524414128,
+    "closest_row": [
+     358,
+     "ĠI"
+    ],
+    "nearest": [
+     [
+      358,
+      "ĠI",
+      1631.04
+     ],
+     [
+      2447,
+      ".I",
+      1131.1
+     ],
+     [
+      24486,
+      "ĉI",
+      959.27
+     ]
+    ],
+    "vector": "stored normalised row of token 40"
+   }
+  },
+  "letter_J": {
+   "text": "J",
+   "ids": [
+    41
+   ],
+   "separator": {
+    "certified_margin": 682.123784103705,
+    "margin_estimate": 719.8152179385397,
+    "closest_row": [
+     619,
+     "ĠJ"
+    ],
+    "nearest": [
+     [
+      619,
+      "ĠJ",
+      1833.83
+     ],
+     [
+      3503,
+      ".J",
+      1219.91
+     ],
+     [
+      10598,
+      "_J",
+      1059.39
+     ]
+    ],
+    "vector": "stored normalised row of token 41"
+   }
+  },
+  "letter_K": {
+   "text": "K",
+   "ids": [
+    42
+   ],
+   "separator": {
+    "certified_margin": 678.4289252901096,
+    "margin_estimate": 716.0045836712816,
+    "closest_row": [
+     730,
+     "ĠK"
+    ],
+    "nearest": [
+     [
+      730,
+      "ĠK",
+      1838.01
+     ],
+     [
+      11352,
+      ".K",
+      1191.31
+     ],
+     [
+      10102,
+      "_K",
+      1171.4
+     ]
+    ],
+    "vector": "stored normalised row of token 42"
+   }
+  },
+  "letter_L": {
+   "text": "L",
+   "ids": [
+    43
+   ],
+   "separator": {
+    "certified_margin": 802.3819712872619,
+    "margin_estimate": 839.499971027024,
+    "closest_row": [
+     444,
+     "ĠL"
+    ],
+    "nearest": [
+     [
+      444,
+      "ĠL",
+      1714.48
+     ],
+     [
+      2351,
+      "_L",
+      1148.2
+     ],
+     [
+      907,
+      "_l",
+      1093.62
+     ]
+    ],
+    "vector": "stored normalised row of token 43"
+   }
+  },
+  "letter_M": {
+   "text": "M",
+   "ids": [
+    44
+   ],
+   "separator": {
+    "certified_margin": 894.2832072387964,
+    "margin_estimate": 931.1151800741759,
+    "closest_row": [
+     386,
+     "ĠM"
+    ],
+    "nearest": [
+     [
+      386,
+      "ĠM",
+      1623.08
+     ],
+     [
+      717,
+      "_m",
+      1084.12
+     ],
+     [
+      1321,
+      ".M",
+      1046.31
+     ]
+    ],
+    "vector": "stored normalised row of token 44"
+   }
+  },
+  "letter_N": {
+   "text": "N",
+   "ids": [
+    45
+   ],
+   "separator": {
+    "certified_margin": 706.0129464520132,
+    "margin_estimate": 743.4498458120506,
+    "closest_row": [
+     451,
+     "ĠN"
+    ],
+    "nearest": [
+     [
+      451,
+      "ĠN",
+      1810.43
+     ],
+     [
+      1604,
+      "_N",
+      1178.28
+     ],
+     [
+      2067,
+      ".N",
+      1129.61
+     ]
+    ],
+    "vector": "stored normalised row of token 45"
+   }
+  },
+  "letter_O": {
+   "text": "O",
+   "ids": [
+    46
+   ],
+   "separator": {
+    "certified_margin": 891.7593859368521,
+    "margin_estimate": 928.6565259745257,
+    "closest_row": [
+     506,
+     "ĠO"
+    ],
+    "nearest": [
+     [
+      506,
+      "ĠO",
+      1625.91
+     ],
+     [
+      48049,
+      "ĉO",
+      1060.73
+     ],
+     [
+      8382,
+      ".O",
+      1011.54
+     ]
+    ],
+    "vector": "stored normalised row of token 46"
+   }
+  },
+  "letter_P": {
+   "text": "P",
+   "ids": [
+    47
+   ],
+   "separator": {
+    "certified_margin": 791.0484733444475,
+    "margin_estimate": 828.1367529907911,
+    "closest_row": [
+     393,
+     "ĠP"
+    ],
+    "nearest": [
+     [
+      393,
+      "ĠP",
+      1726.29
+     ],
+     [
+      620,
+      "_p",
+      1170.83
+     ],
+     [
+      1088,
+      "_P",
+      1062.7
+     ]
+    ],
+    "vector": "stored normalised row of token 47"
+   }
+  },
+  "letter_Q": {
+   "text": "Q",
+   "ids": [
+    48
+   ],
+   "separator": {
+    "certified_margin": 509.17858363421647,
+    "margin_estimate": 547.4933218570804,
+    "closest_row": [
+     1207,
+     "ĠQ"
+    ],
+    "nearest": [
+     [
+      1207,
+      "ĠQ",
+      2005.46
+     ],
+     [
+      10003,
+      ".Q",
+      1400.6
+     ],
+     [
+      13337,
+      "_Q",
+      1373.99
+     ]
+    ],
+    "vector": "stored normalised row of token 48"
+   }
+  },
+  "letter_R": {
+   "text": "R",
+   "ids": [
+    49
+   ],
+   "separator": {
+    "certified_margin": 830.02202785742,
+    "margin_estimate": 866.9928078446501,
+    "closest_row": [
+     431,
+     "ĠR"
+    ],
+    "nearest": [
+     [
+      431,
+      "ĠR",
+      1686.75
+     ],
+     [
+      2568,
+      "_R",
+      1099.91
+     ],
+     [
+      2013,
+      ".R",
+      1075.93
+     ]
+    ],
+    "vector": "stored normalised row of token 49"
+   }
+  },
+  "letter_S": {
+   "text": "S",
+   "ids": [
+    50
+   ],
+   "separator": {
+    "certified_margin": 965.9329042528691,
+    "margin_estimate": 1002.5595104767017,
+    "closest_row": [
+     328,
+     "ĠS"
+    ],
+    "nearest": [
+     [
+      328,
+      "ĠS",
+      1551.61
+     ],
+     [
+      643,
+      "_s",
+      1110.76
+     ],
+     [
+      34,
+      "C",
+      1030.4
+     ]
+    ],
+    "vector": "stored normalised row of token 50"
+   }
+  },
+  "letter_T": {
+   "text": "T",
+   "ids": [
+    51
+   ],
+   "separator": {
+    "certified_margin": 839.0665975099732,
+    "margin_estimate": 875.9581137528439,
+    "closest_row": [
+     350,
+     "ĠT"
+    ],
+    "nearest": [
+     [
+      350,
+      "ĠT",
+      1678.34
+     ],
+     [
+      1139,
+      "_T",
+      1146.55
+     ],
+     [
+      836,
+      ".T",
+      1080.02
+     ]
+    ],
+    "vector": "stored normalised row of token 51"
+   }
+  },
+  "letter_U": {
+   "text": "U",
+   "ids": [
+    52
+   ],
+   "separator": {
+    "certified_margin": 634.053383045173,
+    "margin_estimate": 671.7461711657061,
+    "closest_row": [
+     547,
+     "ĠU"
+    ],
+    "nearest": [
+     [
+      547,
+      "ĠU",
+      1882.32
+     ],
+     [
+      5255,
+      ".U",
+      1178.35
+     ],
+     [
+      6665,
+      "_U",
+      1156.76
+     ]
+    ],
+    "vector": "stored normalised row of token 52"
+   }
+  },
+  "letter_V": {
+   "text": "V",
+   "ids": [
+    53
+   ],
+   "separator": {
+    "certified_margin": 680.9578067752286,
+    "margin_estimate": 718.4489369323128,
+    "closest_row": [
+     647,
+     "ĠV"
+    ],
+    "nearest": [
+     [
+      647,
+      "ĠV",
+      1834.61
+     ],
+     [
+      2273,
+      "_v",
+      1241.29
+     ],
+     [
+      2334,
+      "_V",
+      1188.81
+     ]
+    ],
+    "vector": "stored normalised row of token 53"
+   }
+  },
+  "letter_W": {
+   "text": "W",
+   "ids": [
+    54
+   ],
+   "separator": {
+    "certified_margin": 715.2064883931998,
+    "margin_estimate": 752.5869373959868,
+    "closest_row": [
+     467,
+     "ĠW"
+    ],
+    "nearest": [
+     [
+      467,
+      "ĠW",
+      1800.61
+     ],
+     [
+      1175,
+      ".W",
+      1249.1
+     ],
+     [
+      1670,
+      "_w",
+      1217.25
+     ]
+    ],
+    "vector": "stored normalised row of token 54"
+   }
+  },
+  "letter_X": {
+   "text": "X",
+   "ids": [
+    55
+   ],
+   "separator": {
+    "certified_margin": 688.7792145869553,
+    "margin_estimate": 726.4084834125824,
+    "closest_row": [
+     1599,
+     "ĠX"
+    ],
+    "nearest": [
+     [
+      1599,
+      "ĠX",
+      1828.28
+     ],
+     [
+      6859,
+      "_X",
+      1303.73
+     ],
+     [
+      22123,
+      "ĉX",
+      1194.14
+     ]
+    ],
+    "vector": "stored normalised row of token 55"
+   }
+  },
+  "letter_Y": {
+   "text": "Y",
+   "ids": [
+    56
+   ],
+   "separator": {
+    "certified_margin": 772.6437406191003,
+    "margin_estimate": 809.8518218296122,
+    "closest_row": [
+     809,
+     "ĠY"
+    ],
+    "nearest": [
+     [
+      809,
+      "ĠY",
+      1744.69
+     ],
+     [
+      7507,
+      ".Y",
+      1156.72
+     ],
+     [
+      10626,
+      "_Y",
+      1107.54
+     ]
+    ],
+    "vector": "stored normalised row of token 56"
+   }
+  },
+  "letter_Z": {
+   "text": "Z",
+   "ids": [
+    57
+   ],
+   "separator": {
+    "certified_margin": 593.9591293064311,
+    "margin_estimate": 632.0465467196823,
+    "closest_row": [
+     1863,
+     "ĠZ"
+    ],
+    "nearest": [
+     [
+      1863,
+      "ĠZ",
+      1921.53
+     ],
+     [
+      13476,
+      ".Z",
+      1291.18
+     ],
+     [
+      12302,
+      "_Z",
+      1249.51
+     ]
+    ],
+    "vector": "stored normalised row of token 57"
+   }
+  },
+  "letter_a": {
+   "text": "a",
+   "ids": [
+    64
+   ],
+   "separator": {
+    "certified_margin": 1260.8743632918008,
+    "margin_estimate": 1296.3810979929876,
+    "closest_row": [
+     1478,
+     "Ð°"
+    ],
+    "nearest": [
+     [
+      1478,
+      "Ð°",
+      1257.56
+     ],
+     [
+      264,
+      "Ġa",
+      1076.7
+     ],
+     [
+      5703,
+      "Ø§",
+      1046.4
+     ]
+    ],
+    "vector": "stored normalised row of token 64"
+   }
+  },
+  "letter_b": {
+   "text": "b",
+   "ids": [
+    65
+   ],
+   "separator": {
+    "certified_margin": 1139.898588734049,
+    "margin_estimate": 1175.9014563100286,
+    "closest_row": [
+     293,
+     "Ġb"
+    ],
+    "nearest": [
+     [
+      293,
+      "Ġb",
+      1378.3
+     ],
+     [
+      948,
+      ".b",
+      987.73
+     ],
+     [
+      33,
+      "B",
+      976.47
+     ]
+    ],
+    "vector": "stored normalised row of token 65"
+   }
+  },
+  "letter_c": {
+   "text": "c",
+   "ids": [
+    66
+   ],
+   "separator": {
+    "certified_margin": 1257.1743947407224,
+    "margin_estimate": 1292.8930354106415,
+    "closest_row": [
+     272,
+     "Ġc"
+    ],
+    "nearest": [
+     [
+      272,
+      "Ġc",
+      1262.22
+     ],
+     [
+      666,
+      "_c",
+      946.93
+     ],
+     [
+      520,
+      ".c",
+      920.46
+     ]
+    ],
+    "vector": "stored normalised row of token 66"
+   }
+  },
+  "letter_d": {
+   "text": "d",
+   "ids": [
+    67
+   ],
+   "separator": {
+    "certified_margin": 1281.5775380673044,
+    "margin_estimate": 1317.1612935746125,
+    "closest_row": [
+     294,
+     "Ġd"
+    ],
+    "nearest": [
+     [
+      294,
+      "Ġd",
+      1237.85
+     ],
+     [
+      950,
+      ".d",
+      947.24
+     ],
+     [
+      35,
+      "D",
+      924.19
+     ]
+    ],
+    "vector": "stored normalised row of token 67"
+   }
+  },
+  "letter_e": {
+   "text": "e",
+   "ids": [
+    68
+   ],
+   "separator": {
+    "certified_margin": 1440.044203075966,
+    "margin_estimate": 1475.01264566182,
+    "closest_row": [
+     384,
+     "Ġe"
+    ],
+    "nearest": [
+     [
+      384,
+      "Ġe",
+      1080.9
+     ],
+     [
+      64,
+      "a",
+      919.16
+     ],
+     [
+      78,
+      "o",
+      858.85
+     ]
+    ],
+    "vector": "stored normalised row of token 68"
+   }
+  },
+  "letter_f": {
+   "text": "f",
+   "ids": [
+    69
+   ],
+   "separator": {
+    "certified_margin": 1144.6262631889756,
+    "margin_estimate": 1180.5925803651098,
+    "closest_row": [
+     282,
+     "Ġf"
+    ],
+    "nearest": [
+     [
+      282,
+      "Ġf",
+      1373.74
+     ],
+     [
+      37,
+      "F",
+      998.54
+     ],
+     [
+      833,
+      ".f",
+      951.61
+     ]
+    ],
+    "vector": "stored normalised row of token 69"
+   }
+  },
+  "letter_g": {
+   "text": "g",
+   "ids": [
+    70
+   ],
+   "separator": {
+    "certified_margin": 1045.26619364834,
+    "margin_estimate": 1081.4650513397246,
+    "closest_row": [
+     342,
+     "Ġg"
+    ],
+    "nearest": [
+     [
+      342,
+      "Ġg",
+      1473.17
+     ],
+     [
+      38,
+      "G",
+      962.27
+     ],
+     [
+      1302,
+      ".g",
+      956.91
+     ]
+    ],
+    "vector": "stored normalised row of token 70"
+   }
+  },
+  "letter_h": {
+   "text": "h",
+   "ids": [
+    71
+   ],
+   "separator": {
+    "certified_margin": 1185.0820466132946,
+    "margin_estimate": 1220.8809806916397,
+    "closest_row": [
+     305,
+     "Ġh"
+    ],
+    "nearest": [
+     [
+      305,
+      "Ġh",
+      1334.45
+     ],
+     [
+      39,
+      "H",
+      1003.83
+     ],
+     [
+      860,
+      ".h",
+      863.73
+     ]
+    ],
+    "vector": "stored normalised row of token 71"
+   }
+  },
+  "letter_i": {
+   "text": "i",
+   "ids": [
+    72
+   ],
+   "separator": {
+    "certified_margin": 1292.556136690078,
+    "margin_estimate": 1328.2433514937438,
+    "closest_row": [
+     600,
+     "Ġi"
+    ],
+    "nearest": [
+     [
+      600,
+      "Ġi",
+      1226.42
+     ],
+     [
+      14558,
+      "ÙĬ",
+      1019.28
+     ],
+     [
+      64,
+      "a",
+      930.66
+     ]
+    ],
+    "vector": "stored normalised row of token 72"
+   }
+  },
+  "letter_j": {
+   "text": "j",
+   "ids": [
+    73
+   ],
+   "separator": {
+    "certified_margin": 1174.5861985899535,
+    "margin_estimate": 1210.532054679119,
+    "closest_row": [
+     502,
+     "Ġj"
+    ],
+    "nearest": [
+     [
+      502,
+      "Ġj",
+      1344.31
+     ],
+     [
+      41,
+      "J",
+      1035.04
+     ],
+     [
+      5374,
+      "_j",
+      979.64
+     ]
+    ],
+    "vector": "stored normalised row of token 73"
+   }
+  },
+  "letter_k": {
+   "text": "k",
+   "ids": [
+    74
+   ],
+   "separator": {
+    "certified_margin": 1114.130193645202,
+    "margin_estimate": 1150.3045159169278,
+    "closest_row": [
+     595,
+     "Ġk"
+    ],
+    "nearest": [
+     [
+      595,
+      "Ġk",
+      1404.73
+     ],
+     [
+      42,
+      "K",
+      1033.48
+     ],
+     [
+      4698,
+      "_k",
+      988.62
+     ]
+    ],
+    "vector": "stored normalised row of token 74"
+   }
+  },
+  "letter_l": {
+   "text": "l",
+   "ids": [
+    75
+   ],
+   "separator": {
+    "certified_margin": 1209.1409574971149,
+    "margin_estimate": 1244.8977815660182,
+    "closest_row": [
+     326,
+     "Ġl"
+    ],
+    "nearest": [
+     [
+      326,
+      "Ġl",
+      1310.09
+     ],
+     [
+      918,
+      ".l",
+      873.07
+     ],
+     [
+      907,
+      "_l",
+      843.73
+     ]
+    ],
+    "vector": "stored normalised row of token 75"
+   }
+  },
+  "letter_m": {
+   "text": "m",
+   "ids": [
+    76
+   ],
+   "separator": {
+    "certified_margin": 1163.303535101069,
+    "margin_estimate": 1199.345221780341,
+    "closest_row": [
+     296,
+     "Ġm"
+    ],
+    "nearest": [
+     [
+      296,
+      "Ġm",
+      1355.32
+     ],
+     [
+      77,
+      "n",
+      957.02
+     ],
+     [
+      744,
+      ".m",
+      950.33
+     ]
+    ],
+    "vector": "stored normalised row of token 76"
+   }
+  },
+  "letter_n": {
+   "text": "n",
+   "ids": [
+    77
+   ],
+   "separator": {
+    "certified_margin": 1211.9627263274947,
+    "margin_estimate": 1247.8003827014481,
+    "closest_row": [
+     308,
+     "Ġn"
+    ],
+    "nearest": [
+     [
+      308,
+      "Ġn",
+      1307.59
+     ],
+     [
+      76,
+      "m",
+      957.02
+     ],
+     [
+      45,
+      "N",
+      908.87
+     ]
+    ],
+    "vector": "stored normalised row of token 77"
+   }
+  },
+  "letter_o": {
+   "text": "o",
+   "ids": [
+    78
+   ],
+   "separator": {
+    "certified_margin": 1478.9386547318961,
+    "margin_estimate": 1514.3338945702353,
+    "closest_row": [
+     1456,
+     "Ð¾"
+    ],
+    "nearest": [
+     [
+      1456,
+      "Ð¾",
+      1041.04
+     ],
+     [
+      297,
+      "Ġo",
+      1008.27
+     ],
+     [
+      64,
+      "a",
+      903.45
+     ]
+    ],
+    "vector": "stored normalised row of token 78"
+   }
+  },
+  "letter_p": {
+   "text": "p",
+   "ids": [
+    79
+   ],
+   "separator": {
+    "certified_margin": 1097.299540516016,
+    "margin_estimate": 1133.8112665682565,
+    "closest_row": [
+     281,
+     "Ġp"
+    ],
+    "nearest": [
+     [
+      281,
+      "Ġp",
+      1420.45
+     ],
+     [
+      620,
+      "_p",
+      945.85
+     ],
+     [
+      47,
+      "P",
+      940.25
+     ]
+    ],
+    "vector": "stored normalised row of token 79"
+   }
+  },
+  "letter_q": {
+   "text": "q",
+   "ids": [
+    80
+   ],
+   "separator": {
+    "certified_margin": 900.1142313315645,
+    "margin_estimate": 936.9781201762526,
+    "closest_row": [
+     2804,
+     "Ġq"
+    ],
+    "nearest": [
+     [
+      2804,
+      "Ġq",
+      1617.7
+     ],
+     [
+      18534,
+      "ĉq",
+      1114.36
+     ],
+     [
+      48,
+      "Q",
+      1098.4
+     ]
+    ],
+    "vector": "stored normalised row of token 80"
+   }
+  },
+  "letter_r": {
+   "text": "r",
+   "ids": [
+    81
+   ],
+   "separator": {
+    "certified_margin": 1189.3619763173076,
+    "margin_estimate": 1225.1894212784282,
+    "closest_row": [
+     435,
+     "Ġr"
+    ],
+    "nearest": [
+     [
+      435,
+      "Ġr",
+      1330.08
+     ],
+     [
+      49,
+      "R",
+      892.18
+     ],
+     [
+      2601,
+      "(r",
+      852.44
+     ]
+    ],
+    "vector": "stored normalised row of token 81"
+   }
+  },
+  "letter_s": {
+   "text": "s",
+   "ids": [
+    82
+   ],
+   "separator": {
+    "certified_margin": 1764.71887809481,
+    "margin_estimate": 1799.4018024912402,
+    "closest_row": [
+     274,
+     "Ġs"
+    ],
+    "nearest": [
+     [
+      274,
+      "Ġs",
+      757.09
+     ],
+     [
+      50,
+      "S",
+      731.7
+     ],
+     [
+      98082,
+      "sar",
+      729.57
+     ]
+    ],
+    "vector": "stored normalised row of token 82"
+   }
+  },
+  "letter_t": {
+   "text": "t",
+   "ids": [
+    83
+   ],
+   "separator": {
+    "certified_margin": 1316.3185558844684,
+    "margin_estimate": 1352.1958350003697,
+    "closest_row": [
+     259,
+     "Ġt"
+    ],
+    "nearest": [
+     [
+      259,
+      "Ġt",
+      1203.13
+     ],
+     [
+      734,
+      ".t",
+      842.79
+     ],
+     [
+      67,
+      "d",
+      831.84
+     ]
+    ],
+    "vector": "stored normalised row of token 83"
+   }
+  },
+  "letter_u": {
+   "text": "u",
+   "ids": [
+    84
+   ],
+   "separator": {
+    "certified_margin": 1110.7355563701872,
+    "margin_estimate": 1147.0170633404205,
+    "closest_row": [
+     575,
+     "Ġu"
+    ],
+    "nearest": [
+     [
+      575,
+      "Ġu",
+      1407.61
+     ],
+     [
+      52,
+      "U",
+      1009.22
+     ],
+     [
+      10676,
+      "ĉu",
+      1000.83
+     ]
+    ],
+    "vector": "stored normalised row of token 84"
+   }
+  },
+  "letter_v": {
+   "text": "v",
+   "ids": [
+    85
+   ],
+   "separator": {
+    "certified_margin": 1041.8119824986543,
+    "margin_estimate": 1078.0988919644733,
+    "closest_row": [
+     348,
+     "Ġv"
+    ],
+    "nearest": [
+     [
+      348,
+      "Ġv",
+      1477.22
+     ],
+     [
+      53,
+      "V",
+      1097.66
+     ],
+     [
+      2273,
+      "_v",
+      1012.41
+     ]
+    ],
+    "vector": "stored normalised row of token 85"
+   }
+  },
+  "letter_w": {
+   "text": "w",
+   "ids": [
+    86
+   ],
+   "separator": {
+    "certified_margin": 1031.0257646280613,
+    "margin_estimate": 1067.3560476030843,
+    "closest_row": [
+     289,
+     "Ġw"
+    ],
+    "nearest": [
+     [
+      289,
+      "Ġw",
+      1486.73
+     ],
+     [
+      54,
+      "W",
+      1058.37
+     ],
+     [
+      1418,
+      ".w",
+      1014.29
+     ]
+    ],
+    "vector": "stored normalised row of token 86"
+   }
+  },
+  "letter_x": {
+   "text": "x",
+   "ids": [
+    87
+   ],
+   "separator": {
+    "certified_margin": 1112.6214708765465,
+    "margin_estimate": 1148.895989815634,
+    "closest_row": [
+     856,
+     "Ġx"
+    ],
+    "nearest": [
+     [
+      856,
+      "Ġx",
+      1405.95
+     ],
+     [
+      55,
+      "X",
+      1085.65
+     ],
+     [
+      3212,
+      "_x",
+      994.06
+     ]
+    ],
+    "vector": "stored normalised row of token 87"
+   }
+  },
+  "letter_y": {
+   "text": "y",
+   "ids": [
+    88
+   ],
+   "separator": {
+    "certified_margin": 1445.6979448589334,
+    "margin_estimate": 1481.1740760437401,
+    "closest_row": [
+     379,
+     "Ġy"
+    ],
+    "nearest": [
+     [
+      379,
+      "Ġy",
+      1073.9
+     ],
+     [
+      84307,
+      "yb",
+      950.29
+     ],
+     [
+      84414,
+      "yw",
+      880.34
+     ]
+    ],
+    "vector": "stored normalised row of token 88"
+   }
+  },
+  "letter_z": {
+   "text": "z",
+   "ids": [
+    89
+   ],
+   "separator": {
+    "certified_margin": 1257.1566618670354,
+    "margin_estimate": 1293.003497058453,
+    "closest_row": [
+     1147,
+     "Ġz"
+    ],
+    "nearest": [
+     [
+      1147,
+      "Ġz",
+      1262.28
+     ],
+     [
+      57,
+      "Z",
+      991.35
+     ],
+     [
+      6415,
+      "_z",
+      838.68
+     ]
+    ],
+    "vector": "stored normalised row of token 89"
+   }
+  },
+  "bracket_open": {
+   "text": "(",
+   "ids": [
+    7
+   ],
+   "separator": {
+    "certified_margin": 1099.7040012451619,
+    "margin_estimate": 1136.195978572825,
+    "closest_row": [
+     320,
+     "Ġ("
+    ],
+    "nearest": [
+     [
+      320,
+      "Ġ(",
+      1418.48
+     ],
+     [
+      58,
+      "[",
+      1221.2
+     ],
+     [
+      11,
+      ",",
+      1213.18
+     ]
+    ],
+    "vector": "stored normalised row of token 7"
+   }
+  },
+  "bracket_close": {
+   "text": ")",
+   "ids": [
+    8
+   ],
+   "separator": {
+    "certified_margin": 1147.225376102755,
+    "margin_estimate": 1183.464747814287,
+    "closest_row": [
+     340,
+     ")Ċ"
+    ],
+    "nearest": [
+     [
+      340,
+      ")Ċ",
+      1367.78
+     ],
+     [
+      60,
+      "]",
+      1314.72
+     ],
+     [
+      701,
+      "),",
+      1253.37
+     ]
+    ],
+    "vector": "stored normalised row of token 8"
+   }
+  },
+  "colon": {
+   "text": ":",
+   "ids": [
+    25
+   ],
+   "separator": {
+    "certified_margin": 1205.3568303498128,
+    "margin_estimate": 1242.0367721014081,
+    "closest_row": [
+     11,
+     ","
+    ],
+    "nearest": [
+     [
+      11,
+      ",",
+      1312.13
+     ],
+     [
+      13,
+      ".",
+      1251.46
+     ],
+     [
+      5122,
+      "ï¼ļ",
+      1222.15
+     ]
+    ],
+    "vector": "stored normalised row of token 25"
+   }
+  },
+  "hyphen": {
+   "text": "-",
+   "ids": [
+    12
+   ],
+   "separator": {
+    "certified_margin": 1261.463444044301,
+    "margin_estimate": 1298.0443058882156,
+    "closest_row": [
+     13,
+     "."
+    ],
+    "nearest": [
+     [
+      13,
+      ".",
+      1256.59
+     ],
+     [
+      14,
+      "/",
+      1251.83
+     ],
+     [
+      11,
+      ",",
+      1231.99
+     ]
+    ],
+    "vector": "stored normalised row of token 12"
+   }
+  },
+  "hash": {
+   "text": "#",
+   "ids": [
+    2
+   ],
+   "separator": {
+    "certified_margin": 890.1475698539036,
+    "margin_estimate": 927.1364810313098,
+    "closest_row": [
+     671,
+     "Ġ#"
+    ],
+    "nearest": [
+     [
+      671,
+      "Ġ#",
+      1626.36
+     ],
+     [
+      4956,
+      "#Ċ",
+      1105.3
+     ],
+     [
+      565,
+      "##",
+      1031.77
+     ]
+    ],
+    "vector": "stored normalised row of token 2"
+   }
+  },
+  "slash": {
+   "text": "/",
+   "ids": [
+    14
+   ],
+   "separator": {
+    "certified_margin": 1265.8334913546732,
+    "margin_estimate": 1301.9123923316984,
+    "closest_row": [
+     12,
+     "-"
+    ],
+    "nearest": [
+     [
+      12,
+      "-",
+      1251.83
+     ],
+     [
+      7,
+      "(",
+      1174.94
+     ],
+     [
+      11,
+      ",",
+      1170.03
+     ]
+    ],
+    "vector": "stored normalised row of token 14"
+   }
+  },
+  "period": {
+   "text": ".",
+   "ids": [
+    13
+   ],
+   "separator": {
+    "certified_margin": 919.8599154975639,
+    "margin_estimate": 957.4838980760142,
+    "closest_row": [
+     11,
+     ","
+    ],
+    "nearest": [
+     [
+      11,
+      ",",
+      1595.92
+     ],
+     [
+      220,
+      "Ġ",
+      1433.96
+     ],
+     [
+      624,
+      ".Ċ",
+      1274.03
+     ]
+    ],
+    "vector": "stored normalised row of token 13"
+   }
+  },
+  "hexdigit_a": {
+   "text": "a",
+   "ids": [
+    64
+   ],
+   "separator": {
+    "certified_margin": 1260.8743632918008,
+    "margin_estimate": 1296.3810979929876,
+    "closest_row": [
+     1478,
+     "Ð°"
+    ],
+    "nearest": [
+     [
+      1478,
+      "Ð°",
+      1257.56
+     ],
+     [
+      264,
+      "Ġa",
+      1076.7
+     ],
+     [
+      5703,
+      "Ø§",
+      1046.4
+     ]
+    ],
+    "vector": "stored normalised row of token 64"
+   }
+  },
+  "hexdigit_b": {
+   "text": "b",
+   "ids": [
+    65
+   ],
+   "separator": {
+    "certified_margin": 1139.898588734049,
+    "margin_estimate": 1175.9014563100286,
+    "closest_row": [
+     293,
+     "Ġb"
+    ],
+    "nearest": [
+     [
+      293,
+      "Ġb",
+      1378.3
+     ],
+     [
+      948,
+      ".b",
+      987.73
+     ],
+     [
+      33,
+      "B",
+      976.47
+     ]
+    ],
+    "vector": "stored normalised row of token 65"
+   }
+  },
+  "hexdigit_c": {
+   "text": "c",
+   "ids": [
+    66
+   ],
+   "separator": {
+    "certified_margin": 1257.1743947407224,
+    "margin_estimate": 1292.8930354106415,
+    "closest_row": [
+     272,
+     "Ġc"
+    ],
+    "nearest": [
+     [
+      272,
+      "Ġc",
+      1262.22
+     ],
+     [
+      666,
+      "_c",
+      946.93
+     ],
+     [
+      520,
+      ".c",
+      920.46
+     ]
+    ],
+    "vector": "stored normalised row of token 66"
+   }
+  },
+  "hexdigit_d": {
+   "text": "d",
+   "ids": [
+    67
+   ],
+   "separator": {
+    "certified_margin": 1281.5775380673044,
+    "margin_estimate": 1317.1612935746125,
+    "closest_row": [
+     294,
+     "Ġd"
+    ],
+    "nearest": [
+     [
+      294,
+      "Ġd",
+      1237.85
+     ],
+     [
+      950,
+      ".d",
+      947.24
+     ],
+     [
+      35,
+      "D",
+      924.19
+     ]
+    ],
+    "vector": "stored normalised row of token 67"
+   }
+  },
+  "hexdigit_e": {
+   "text": "e",
+   "ids": [
+    68
+   ],
+   "separator": {
+    "certified_margin": 1440.044203075966,
+    "margin_estimate": 1475.01264566182,
+    "closest_row": [
+     384,
+     "Ġe"
+    ],
+    "nearest": [
+     [
+      384,
+      "Ġe",
+      1080.9
+     ],
+     [
+      64,
+      "a",
+      919.16
+     ],
+     [
+      78,
+      "o",
+      858.85
+     ]
+    ],
+    "vector": "stored normalised row of token 68"
+   }
+  },
+  "hexdigit_f": {
+   "text": "f",
+   "ids": [
+    69
+   ],
+   "separator": {
+    "certified_margin": 1144.6262631889756,
+    "margin_estimate": 1180.5925803651098,
+    "closest_row": [
+     282,
+     "Ġf"
+    ],
+    "nearest": [
+     [
+      282,
+      "Ġf",
+      1373.74
+     ],
+     [
+      37,
+      "F",
+      998.54
+     ],
+     [
+      833,
+      ".f",
+      951.61
+     ]
+    ],
+    "vector": "stored normalised row of token 69"
+   }
+  },
+  "roman_I": {
+   "text": "I",
+   "ids": [
+    40
+   ],
+   "separator": {
+    "certified_margin": 886.5717575333601,
+    "margin_estimate": 923.6390524414128,
+    "closest_row": [
+     358,
+     "ĠI"
+    ],
+    "nearest": [
+     [
+      358,
+      "ĠI",
+      1631.04
+     ],
+     [
+      2447,
+      ".I",
+      1131.1
+     ],
+     [
+      24486,
+      "ĉI",
+      959.27
+     ]
+    ],
+    "vector": "stored normalised row of token 40"
+   }
+  },
+  "roman_V": {
+   "text": "V",
+   "ids": [
+    53
+   ],
+   "separator": {
+    "certified_margin": 680.9578067752286,
+    "margin_estimate": 718.4489369323128,
+    "closest_row": [
+     647,
+     "ĠV"
+    ],
+    "nearest": [
+     [
+      647,
+      "ĠV",
+      1834.61
+     ],
+     [
+      2273,
+      "_v",
+      1241.29
+     ],
+     [
+      2334,
+      "_V",
+      1188.81
+     ]
+    ],
+    "vector": "stored normalised row of token 53"
+   }
+  },
+  "roman_X": {
+   "text": "X",
+   "ids": [
+    55
+   ],
+   "separator": {
+    "certified_margin": 688.7792145869553,
+    "margin_estimate": 726.4084834125824,
+    "closest_row": [
+     1599,
+     "ĠX"
+    ],
+    "nearest": [
+     [
+      1599,
+      "ĠX",
+      1828.28
+     ],
+     [
+      6859,
+      "_X",
+      1303.73
+     ],
+     [
+      22123,
+      "ĉX",
+      1194.14
+     ]
+    ],
+    "vector": "stored normalised row of token 55"
+   }
+  },
+  "bit_0": {
+   "text": "0",
+   "ids": [
+    15
+   ],
+   "separator": {
+    "certified_margin": 639.543642227273,
+    "margin_estimate": 677.1396899389665,
+    "closest_row": [
+     16,
+     "1"
+    ],
+    "nearest": [
+     [
+      16,
+      "1",
+      1877.03
+     ],
+     [
+      17,
+      "2",
+      1831.71
+     ],
+     [
+      20,
+      "5",
+      1767.52
+     ]
+    ],
+    "vector": "stored normalised row of token 15"
+   }
+  },
+  "bit_1": {
+   "text": "1",
+   "ids": [
+    16
+   ],
+   "separator": {
+    "certified_margin": 470.70789148997665,
+    "margin_estimate": 509.1157242761983,
+    "closest_row": [
+     17,
+     "2"
+    ],
+    "nearest": [
+     [
+      17,
+      "2",
+      2046.48
+     ],
+     [
+      18,
+      "3",
+      1926.24
+     ],
+     [
+      15,
+      "0",
+      1877.03
+     ]
+    ],
+    "vector": "stored normalised row of token 16"
+   }
+  },
+  "other": {
+   "text": null,
+   "ids": null,
+   "kind": "complement",
+   "note": "every token of the program format that is not named at the place; read as the class without a code column"
+  }
+ },
+ "tokens": {
+  " ": 220,
+  "!": 0,
+  "\"": 1,
+  "#": 2,
+  "$": 3,
+  "%": 4,
+  "&": 5,
+  "'": 6,
+  "(": 7,
+  ")": 8,
+  "*": 9,
+  "+": 10,
+  ",": 11,
+  "-": 12,
+  ".": 13,
+  "/": 14,
+  "0": 15,
+  "1": 16,
+  "2": 17,
+  "3": 18,
+  "4": 19,
+  "5": 20,
+  "6": 21,
+  "7": 22,
+  "8": 23,
+  "9": 24,
+  ":": 25,
+  ";": 26,
+  "<": 27,
+  "=": 28,
+  ">": 29,
+  "?": 30,
+  "@": 31,
+  "A": 32,
+  "B": 33,
+  "C": 34,
+  "D": 35,
+  "E": 36,
+  "F": 37,
+  "G": 38,
+  "H": 39,
+  "I": 40,
+  "J": 41,
+  "K": 42,
+  "L": 43,
+  "M": 44,
+  "N": 45,
+  "O": 46,
+  "P": 47,
+  "Q": 48,
+  "R": 49,
+  "S": 50,
+  "T": 51,
+  "U": 52,
+  "V": 53,
+  "W": 54,
+  "X": 55,
+  "Y": 56,
+  "Z": 57,
+  "[": 58,
+  "\\": 59,
+  "]": 60,
+  "^": 61,
+  "_": 62,
+  "`": 63,
+  "a": 64,
+  "b": 65,
+  "c": 66,
+  "d": 67,
+  "e": 68,
+  "f": 69,
+  "g": 70,
+  "h": 71,
+  "i": 72,
+  "j": 73,
+  "k": 74,
+  "l": 75,
+  "m": 76,
+  "n": 77,
+  "o": 78,
+  "p": 79,
+  "q": 80,
+  "r": 81,
+  "s": 82,
+  "t": 83,
+  "u": 84,
+  "v": 85,
+  "w": 86,
+  "x": 87,
+  "y": 88,
+  "z": 89,
+  "{": 90,
+  "|": 91,
+  "}": 92,
+  "~": 93
+ }
+}
